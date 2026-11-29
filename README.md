@@ -1,12 +1,8 @@
 # Wong Factions — Player Info
 
-Documentation for players on the Wong Factions server.
+Player documentation for the Wong Factions Minecraft server.
 
-## Pages
-
-- [How to Join](How-to-Join.md)
-
-Coming: Getting Started, Rules, Factions & Claims, Economy & Shops, Raiding & Base Defense, Events & Rewards, Progression, Commands & FAQ.
+**Start here: [Home](Home.md)**
 
 ---
 
