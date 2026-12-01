@@ -1,6 +1,6 @@
 # Shop
 
-The server shop buys and sells items at fixed prices. It's the easiest way to turn what you've gathered into money. It comes from **EconomyShopGUI**.
+The server shop (`/shop`) is where most money-making methods turn items into cash. Sell drops from [spawners](Making-Money-Spawners.md), harvests from [farms](Making-Money-Farms.md), and materials from [mining](Making-Money-Mining.md) directly to the server. The shop is run by **EconomyShopGUI** and buys and sells at fixed prices.
 
 ## Commands
 
