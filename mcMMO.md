@@ -45,24 +45,6 @@ Getting one skill to 1000 takes **11,010,000 XP**. **Power level** is all 19 ski
 
 Abilities, bonus drops and every other unlock scale with the level, so the high-end numbers in the skill pages assume 1000. Where a config caps a bonus before 1000, the page says so.
 
-## Abilities
-
-Eight skills have an ability. Right-click while holding the skill's tool to arm it, then use the tool to trigger it.
-
-| Ability | Skill | Length | Cooldown |
-|---|---|---|---|
-| Super Breaker | Mining | 20s (cap at level 900) | 240s |
-| Giga Drill Breaker | Excavation | 20s (cap at level 900) | 240s |
-| Green Terra | Herbalism | 15s (cap at level 650) | 240s |
-| Tree Feller | Woodcutting | 20s (cap at level 900) | 240s |
-| Skull Splitter | Axes | 10s (cap at level 400) | 240s |
-| Serrated Strikes | Swords | 10s (cap at level 400) | 240s |
-| Berserk | Unarmed | 20s (cap at level 900) | 240s |
-
-An ability lasts `2 seconds + one second per 50 levels`, with the cap above. Blast Mining is the exception: it is not a timed ability, you right-click TNT within 100 blocks to detonate it remotely, on a 60-second cooldown.
-
-Abilities arm on right-click by default. `/mcability` toggles that, `/mccooldown` shows your timers, and every block broken in an ability costs extra tool durability.
-
 ## Parties
 
 A party shares XP with everyone nearby.
@@ -79,7 +61,7 @@ A party shares XP with everyone nearby.
 
 Parties hold **10** players, party members cannot hurt each other, and XP is shared with members within **75 blocks**. The share is `your XP / party size × 1.5`, so a pair gets 75% each and a group of five 30% each - the party as a whole always earns 1.5× what one player would. Features unlock with the party's own level: chat at 1, teleport at 2, alliance at 5, item sharing at 8, XP sharing at 10.
 
-## Leaderboards
+## Commands
 
 | Command | What it does |
 |---|---|
@@ -87,6 +69,8 @@ Parties hold **10** players, party members cannot hurt each other, and XP is sha
 | `/mmopower` | Your power level |
 | `/mcrank [player]` | A player's rank in each skill |
 | `/mctop <skill> [page]` | Top players for a skill |
+| `/mcability` | Toggle arming abilities on right-click |
+| `/mccooldown` | Show your ability cooldowns |
 
 ## Credits
 
