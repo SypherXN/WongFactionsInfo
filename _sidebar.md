@@ -92,3 +92,9 @@
 - [Enchanting](Special-Shop-Enchanting.md)
 - [Miscellaneous](Special-Shop-Miscellaneous.md)
 - [Crate Keys](Special-Shop-Crate-Keys.md)
+
+**Gambling**
+
+- [Overview](Gambling.md)
+- [Crates](Gambling-Crates.md)
+- [Coin Flip](Gambling-Coin-Flip.md)

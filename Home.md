@@ -32,3 +32,6 @@ A small private factions server, run for friends who want a more relaxed take on
   - [Crazy Enchantments](Gear-Crazy-Enchantments.md) - 160 enchantments in five tiers
   - [Overcap Scrolls](Gear-Overcap-Scrolls.md) - push vanilla enchantments past their maximum
   - [Gear Sets](Gear-Sets.md) - six four-piece armour sets
+- [Gambling](Gambling.md)
+  - [Crates](Gambling-Crates.md)
+  - [Coin Flip](Gambling-Coin-Flip.md)
