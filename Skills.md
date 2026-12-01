@@ -2,7 +2,7 @@
 
 **mcMMO** runs alongside normal Minecraft. You level its skills by doing the activity, and higher levels unlock passive bonuses and timed abilities.
 
-Levels are unlimited on this server (`Level_Cap: 0` for every skill), so a skill never stops growing.
+This server runs mcMMO in **Retro mode**, so skills go from **1 to 1000**. The scale is cosmetic: XP comes about ten times faster and the level requirements are ten times higher, so it feels like the old mcMMO. Power level has no cap.
 
 ## The skills
 
@@ -51,11 +51,11 @@ Abilities are switched on server-wide. You ready one by **right-clicking while h
 | `/mccooldown` | Show the cooldowns on all your abilities |
 | `/stats` | Your skill levels and XP |
 
-Abilities need a minimum skill level before they unlock. In standard mode the first ranks open early — for example Super Breaker at Mining 5, Blast Mining at Mining 10, and Mother Lode at Mining 100.
+Abilities need a minimum skill level before they unlock. On this server Super Breaker opens at Mining **50**, Blast Mining and Bigger Bombs at Mining **100**, and Mother Lode at Mining **1000**.
 
 ## When things unlock
 
-Each skill has subskills with rank requirements between level 1 and 100. The in-game skill pages show the exact numbers for your level:
+Each skill has subskills with rank requirements between level 1 and 1000. The in-game skill pages show the exact numbers for your level:
 
 `/mining`, `/excavation`, `/woodcutting`, `/herbalism`, `/fishing`, `/acrobatics`, `/swords`, `/axes`, `/unarmed`, `/archery`, `/crossbows`, `/tridents`, `/maces`, `/spears`, `/taming`, `/repair`, `/salvage`, `/smelting`, `/alchemy`
 
