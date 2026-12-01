@@ -23,3 +23,8 @@
 **Making Money**
 
 - [Overview](Making-Money.md)
+- [Shop](Making-Money-Shop.md)
+- [Spawners](Making-Money-Spawners.md)
+- [Farms](Making-Money-Farms.md)
+- [Mining](Making-Money-Mining.md)
+- [Auction House](Making-Money-Auction-House.md)
