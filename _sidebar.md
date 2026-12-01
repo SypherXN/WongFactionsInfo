@@ -27,3 +27,4 @@
 - [Farms](Making-Money-Farms.md)
 - [Mining](Making-Money-Mining.md)
 - [Auction House](Making-Money-Auction-House.md)
+- [Additional Tools](Making-Money-Additional-Tools.md)
