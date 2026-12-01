@@ -36,6 +36,17 @@ With a single ally slot, allying is a real commitment: you can only back one fac
 
 Neutrals can fight each other on this server, so "neutral" is not a peace agreement — only ally status stops damage outright, and that costs you your only ally slot.
 
+## Ally warps and `/f ahome`
+
+| Command | What it does |
+|---|---|
+| `/f allywarp <faction> [warp] [password]` | Teleport to one of an allied faction's warps. Aliases: `awarp`, `allyfwarp`, `warpally`. |
+| `/f ahome <player>` | Send a player to *their own* faction home. |
+
+**Ally warps.** Only factions you are at least truced with qualify, and since truces are off here, that means your ally. The warp's owner must have allowed their allies to use warps in `/f perm`. If the warp has a password, add it on the end. It has the same 10-second warmup as your own warps.
+
+**`/f ahome`.** This sends the named player to the faction home *they* have set, not yours. It is a way to bring a member back to base, and it moves the target, not you. If the player is offline, or their faction has no home, you get an error instead.
+
 ## Enemy territory
 
 Walking into an enemy's land is hostile territory in a literal sense:
