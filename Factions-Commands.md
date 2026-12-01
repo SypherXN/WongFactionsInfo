@@ -2,46 +2,54 @@
 
 `/f` is short for `/factions` — both work. Run `/f help` in game for the full list.
 
-## Starting and quitting
+## Faction management
 
 | Command | What it does |
 |---|---|
-| `/f create <tag>` | Found a faction. Costs $25,000. |
-| `/f join <faction>` | Join an existing faction. Free. |
+| `/f create <tag>` | Create a faction. Costs $25,000. |
+| `/f join <faction>` | Join an existing faction. |
 | `/f leave` | Leave your faction. |
 | `/f disband` | Delete your faction (leader only). |
 | `/f description <text>` | Set the faction description. |
-| `/f tag <tag>` | Rename your tag (3–10 characters). |
+| `/f tag <tag>` | Rename your faction (3–10 characters). |
 
-## Land
+## Claims
 
 | Command | What it does |
 |---|---|
 | `/f claim` | Claim the chunk you're standing in. |
 | `/f claimline` | Claim a line of chunks in the direction you're facing. |
-| `/f claimat <x> <z>` | Claim a specific chunk. |
+| `/f claim radius <r>` | Claim a square of chunks around you — `r` chunks out in every direction, up to 4 (a 9×9 area, 81 chunks) |
 | `/f claimfill` | Fill the gaps between your claims. |
 | `/f autoclaim` | Claim every chunk you walk into. |
-| `/f autounclaim` | The same, but unclaiming. |
+| `/f autounclaim` | Unclaim every chunk you walk into, until you turn it off. |
 | `/f unclaim` | Unclaim the chunk you're standing in. |
 | `/f unclaimall` | Unclaim everything. |
 | `/f map` | Show nearby claims on your map. |
 | `/f seechunk` | Draw the chunk border you're standing in. |
 | `/f showclaims` | List all of your faction's claims. |
 
-## Home
+## Teleportation
 
 | Command | What it does |
 |---|---|
 | `/f sethome` | Set the faction home. Must be inside your own claims, costs $500. |
-| `/f home` | Teleport to the faction home. Free. |
+| `/f home` | Teleport to the faction home. |
 | `/f delhome` | Remove the faction home. |
+| `/f warp` | Open the faction warp menu. |
+| `/f warp <name>` | Use one of your faction's warps. |
+| `/f setwarp <name>` | Create a warp where you're standing. |
+| `/f delwarp <name>` | Delete a warp. |
 
-## People
+The **home** is your base - one per faction, and it has to be inside your own claims. **Warps** are extra named points, up to **5** per faction, free to set and use. The Warps upgrade in `/f upgrades` raises that to 6, 8 or 10.
+
+`/f home` has a **15-second warmup**, warps **10 seconds**. Leaders decide who can set and use them with `/f perm`.
+
+## Roster management
 
 | Command | What it does |
 |---|---|
-| `/f invite <player>` | Invite someone. Free. |
+| `/f invite <player>` | Invite someone. |
 | `/f deinvite <player>` | Cancel an invite. |
 | `/f showinvites` | See your pending invites. |
 | `/f kick <player>` | Remove a member. |
@@ -51,7 +59,7 @@
 | `/f mod <player>` | Make someone a moderator. |
 | `/f owner <player>` | Hand over leadership. |
 | `/f role <player> <role>` | Set someone's role directly. |
-| `/f roster` | Show the member roster. |
+| `/f reserve <tag> <player>` | Reserve a faction tag for a player before they found it. |
 
 ## Diplomacy
 
@@ -76,8 +84,24 @@
 | `/f coords` | Coordinates of your claims. |
 | `/f perm` | Open the permissions editor. |
 | `/f upgrades` | Open the faction upgrades shop. |
-| `/f rules` | Server rules. |
+| `/f rules` | Show your faction's own rules (`add`, `set`, `remove`, `clear`). |
 | `/f chat` | Talk in faction chat. |
 | `/f notifications` | Toggle faction notifications. |
-| `/f fly` | Toggle faction flight. |
+| `/f chest` | Open your faction's virtual chest. It can't be raided. Starts at 1 row; the Faction Chest upgrade adds more. |
+| `/f checkpoint` | Set a faction checkpoint. |
+| `/f tnt` / `/f tnt add <amount>` / `/f tnt take <amount>` | Check, deposit into or withdraw from your faction's TNT bank. |
+| `/f tntfill <radius> <amount>` | Load every dispenser in range from the TNT bank. See [TNT Bank](Factions-TNT-Bank.md). |
+| `/f title <player> <title>` | Set a member's title (colour codes supported). |
+| `/f global` | Toggle public chat off so you only see faction chats. |
+| `/f invsee <player>` | View a faction member's inventory. |
+| `/f stealth` | Enter stealth mode so you don't disable enemies' flight. |
+| `/f fly` | Toggle faction flight. See [Fly & Stealth](Factions-Fly.md). |
+| `/f check <walls/buffers/settings/leaderboard>` | Audit your own base. See [Defending Your Base](Factions-Defending.md). |
+| `/f money` / `/f bank` | Faction bank: `b`, `d <amount>`, `w <amount>`, `ff`, `fp`, `pf`. See [Money & Points](Factions-Money.md). |
+| `/f focus <player>` | Mark a player for your whole faction. |
+| `/f open` | Let anyone join without an invite. |
+| `/f paypal` | Store your faction's PayPal link. |
+| `/f audit` | Show the faction activity log. |
 | `/f stuck` | Teleport out if you're trapped. |
+
+A handful of commands that appear in the plugin's own help text are **not installed** on this server — no `/f vault`, `/f weewoo`, `/f logout`, `/f wild`, `/f missions`, `/f shop`, `/f discord` or war banners. The full list is at the end of [Everything Else](Factions-Extras.md).
