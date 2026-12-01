@@ -20,7 +20,7 @@
 - [Faction Top](Factions-Faction-Top.md)
 - [Other Commands](Factions-Extras.md)
 
-**Making Money**
+**[Making Money](Making-Money.md)**
 
 - [Overview](Making-Money.md)
 - [Shop](Making-Money-Shop.md)
