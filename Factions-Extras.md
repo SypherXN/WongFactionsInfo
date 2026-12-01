@@ -38,7 +38,7 @@ Set a faction checkpoint, then teleport back to it. It has a **10-second warmup*
 |---|---|
 | `/f chat` | Switch between faction, ally and public chat |
 | `/f global` | Toggle public chat off, so you only see faction chats |
-| `/f paypal` | Store your faction's PayPal link, shown in faction info |
+| `/f paypal` | View your faction's PayPal link |
 | `/f invsee <player>` | Look inside a faction member's inventory |
 
 ## What isn't available

@@ -76,6 +76,7 @@ The **home** is your base - one per faction, and it has to be inside your own cl
 | `/f chat` | Talk in faction chat. |
 | `/f togglealliancechat` | Switch to ally chat, so only allies and truces see what you type. |
 | `/f logins` | Toggle login/logout notifications for your faction members. |
+| `/f rally` | Send your coordinates to the whole faction as a rally point. |
 | `/f global` | Toggle public chat off so you only see faction chats. |
 
 ## Diplomacy
@@ -117,7 +118,7 @@ The **home** is your base - one per faction, and it has to be inside your own cl
 | `/f money` / `/f bank` | Faction bank: `b`, `d <amount>`, `w <amount>`, `ff`, `fp`, `pf`. See [Money & Points](Factions-Money.md). |
 | `/f focus <player>` | Mark a player for your whole faction. |
 | `/f open` | Let anyone join without an invite. |
-| `/f paypal` | Store your faction's PayPal link. |
+| `/f paypal` | View your faction's PayPal link. |
 | `/f audit` | Show the faction activity log. |
 | `/f stuck` | Teleport out if you're trapped. |
 
