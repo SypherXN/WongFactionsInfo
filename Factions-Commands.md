@@ -75,6 +75,7 @@ The **home** is your base - one per faction, and it has to be inside your own cl
 |---|---|
 | `/f chat` | Talk in faction chat. |
 | `/f togglealliancechat` | Switch to ally chat, so only allies and truces see what you type. |
+| `/f logins` | Toggle login/logout notifications for your faction members. |
 | `/f global` | Toggle public chat off so you only see faction chats. |
 
 ## Diplomacy
