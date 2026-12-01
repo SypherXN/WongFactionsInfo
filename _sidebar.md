@@ -48,6 +48,10 @@
 - [Notes, Bottles & Credits](Making-Money-Withdraw.md)
 - [Additional Tools](Making-Money-Additional-Tools.md)
 
+**Skills**
+
+- [Skills & Progression](Skills.md)
+
 **Special Shop**
 
 - [Overview](Special-Shop.md)
