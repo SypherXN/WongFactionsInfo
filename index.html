@@ -4,7 +4,40 @@
   <meta charset="UTF-8">
   <title>Wong Factions — Player Info</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
-  <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@4/lib/themes/dark.css">
+  <style>
+    :root {
+      --theme-color: #ff8fb1;
+      --accent: #ff8fb1;
+      --accent-soft: rgba(255, 143, 177, 0.16);
+      --bg: #14121a;
+      --bg-soft: #1b1823;
+    }
+    body { background: var(--bg); }
+    .sidebar { background: var(--bg-soft); }
+    .sidebar ul li a:hover,
+    .sidebar ul li.active > a { color: var(--accent); }
+    .sidebar ul li.active > a { border-right-color: var(--accent); }
+    .markdown-section a { color: var(--accent); }
+    .markdown-section a:hover { text-decoration: underline; }
+    .markdown-section blockquote {
+      border-left: 4px solid var(--accent);
+      background: var(--accent-soft);
+      border-radius: 0 4px 4px 0;
+    }
+    .markdown-section code {
+      background: rgba(255, 143, 177, 0.10);
+      color: #ffd0e0;
+    }
+    .markdown-section pre > code { background: #0e0c13; color: #f2e9ef; }
+    .markdown-section table tr:nth-child(2n) { background: var(--bg-soft); }
+    .markdown-section th { border-bottom-color: var(--accent); }
+    ::selection { background: var(--accent-soft); }
+    .search input { background: #0e0c13; border-color: #2a2536; color: #f2e9ef; }
+    .search .results-panel { background: var(--bg-soft); border-color: #2a2536; }
+    .search .matching-post:hover { background: var(--accent-soft); }
+    .app-name-link { color: var(--accent) !important; }
+  </style>
 </head>
 <body>
   <div id="app">Loading…</div>
@@ -12,6 +45,7 @@
     window.$docsify = {
       name: 'Wong Factions',
       repo: 'SypherXN/WongFactionsInfo',
+      themeColor: '#ff8fb1',
       homepage: 'Home.md',
       loadSidebar: true,
       subMaxLevel: 2,
