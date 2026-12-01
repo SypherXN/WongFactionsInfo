@@ -71,6 +71,18 @@
 - [Smelting](mcMMO-Smelting.md)
 - [Alchemy](mcMMO-Alchemy.md)
 
+**Gear**
+
+- [Overview](Gear.md)
+- [Crazy Enchantments](Gear-Crazy-Enchantments.md)
+- [Simple Enchantments](Gear-Enchantments-Simple.md)
+- [Unique Enchantments](Gear-Enchantments-Unique.md)
+- [Elite Enchantments](Gear-Enchantments-Elite.md)
+- [Ultimate Enchantments](Gear-Enchantments-Ultimate.md)
+- [Legendary Enchantments](Gear-Enchantments-Legendary.md)
+- [Overcap Scrolls](Gear-Overcap-Scrolls.md)
+- [Gear Sets](Gear-Sets.md)
+
 **Special Shop**
 
 - [Overview](Special-Shop.md)

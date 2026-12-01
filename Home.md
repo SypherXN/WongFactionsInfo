@@ -28,3 +28,7 @@ A small private factions server, run for friends who want a more relaxed take on
   - [Miscellaneous](Special-Shop-Miscellaneous.md) - sand wand and lightning wand
   - [Crate Keys](Special-Shop-Crate-Keys.md) - five crate keys and the Envoy Flare
 - [mcMMO](mcMMO.md) - 19 skills, levelling, abilities and parties
+- [Gear](Gear.md) - custom enchantments, overcap scrolls and armour sets
+  - [Crazy Enchantments](Gear-Crazy-Enchantments.md) - 160 enchantments in five tiers
+  - [Overcap Scrolls](Gear-Overcap-Scrolls.md) - push vanilla enchantments past their maximum
+  - [Gear Sets](Gear-Sets.md) - six four-piece armour sets
