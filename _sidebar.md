@@ -30,6 +30,13 @@
 - [LPC](Chat-LPC.md)
 - [Simple Voice Chat](Chat-Simple-Voice-Chat.md)
 
+**Events**
+
+- [Overview](Events.md)
+- [KOTH](Events-KOTH.md)
+- [Bosses](Events-Bosses.md)
+- [Envoys](Events-Envoys.md)
+
 **Making Money**
 
 - [Overview](Making-Money.md)
