@@ -56,9 +56,7 @@ On a melee swing the bonus is scaled by your attack charge, so a spam-clicked hi
 
 ## Limit Break
 
-Limit Break adds damage to trident hits on players in heavy armour. The raw bonus is your rank, then scaled by the target's armour quality: **×0.25** for leather-tier up to **×1.00** for diamond and netherite. Melee hits scale it by attack charge; thrown tridents apply it flat.
-
-Limit Break is PvP only here - `AllowPVE` is false in the server config.
+Ten ranks, one every 100 levels from 100 to 1000. Limit Break raises the damage ceiling on your hits, so a high-rank strike is not clipped before it lands. On this server it is **PvP only** - `AllowPVE` is false in the config, so it does nothing to mobs. The per-rank figures live in the plugin code rather than the server configs, so this page does not quote them.
 
 ## Commands
 

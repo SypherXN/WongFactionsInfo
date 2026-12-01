@@ -83,7 +83,7 @@ Block Cracker is allowed in the config, so Berserk can also break weak blocks su
 
 ## Limit Break
 
-Ten ranks, one every 100 levels, from 100 to 1000. The rank values are not in the server configs, so this page does not give a damage figure.
+Ten ranks, one every 100 levels from 100 to 1000. Limit Break raises the damage ceiling on your hits, so a high-rank strike is not clipped before it lands. On this server it is **PvP only** - `AllowPVE` is false in the config, so it does nothing to mobs. The per-rank figures live in the plugin code rather than the server configs, so this page does not quote them.
 
 ## Item pickup
 

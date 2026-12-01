@@ -48,11 +48,11 @@ Right-click while holding an axe to ready it, then chop a log to trigger it.
 
 ## Knock on Wood
 
-Ranks 1 and 2 unlock at 300 and 600. It works with Tree Feller, and the config adds XP orbs to the drops.
+Unlocks at 300, with a second rank at 600. While Tree Feller is running it can turn up extra loot from the tree you fell - the rank 2 upgrade adds experience orbs to the drops.
 
 ## Leaf Blower
 
-Unlocks at level 150.
+Unlocks at 150. Shearing leaves clears them far faster than normal: instead of one leaf block per click, the cluster around it goes at once.
 
 ## Commands
 
