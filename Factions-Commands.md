@@ -100,26 +100,40 @@ The **home** is your base - one per faction, and it has to be inside your own cl
 | `/f status` | Your faction's current state at a glance. |
 | `/f near` | List nearby factions. |
 | `/f coords` | Coordinates of your claims. |
+| `/f rules` | Show your faction's own rules (`add`, `set`, `remove`, `clear`). |
+| `/f sb` | Toggle the faction scoreboard. |
+| `/f notifications` | Toggle faction notifications. |
+| `/f audit` | Show the faction activity log. |
+| `/f paypal` | View your faction's PayPal link. |
+
+## Faction settings
+
+| Command | What it does |
+|---|---|
 | `/f perm` | Open the permissions editor. |
 | `/f upgrades` | Open the faction upgrades shop. |
-| `/f rules` | Show your faction's own rules (`add`, `set`, `remove`, `clear`). |
-| `/f notifications` | Toggle faction notifications. |
-| `/f sb` | Toggle the faction scoreboard. |
+| `/f open` | Let anyone join without an invite. |
+| `/f title <player> <title>` | Set a member's title (colour codes supported). |
+| `/f focus <player>` | Mark a player for your whole faction. |
+
+## Storage and bank
+
+| Command | What it does |
+|---|---|
 | `/f chest` | Open your faction's virtual chest. It can't be raided. Starts at 1 row; the Faction Chest upgrade adds more. |
 | `/f viewchest <faction>` | Look inside another faction's chest. |
-| `/f checkpoint` | Set a faction checkpoint. |
+| `/f money` / `/f bank` | Faction bank: `b`, `d <amount>`, `w <amount>`, `ff`, `fp`, `pf`. See [Money & Points](Factions-Money.md). |
 | `/f tnt` / `/f tnt add <amount>` / `/f tnt take <amount>` | Check, deposit into or withdraw from your faction's TNT bank. |
 | `/f tntfill <radius> <amount>` | Load every dispenser in range from the TNT bank. See [TNT Bank](Factions-TNT-Bank.md). |
-| `/f title <player> <title>` | Set a member's title (colour codes supported). |
-| `/f invsee <player>` | View a faction member's inventory. |
-| `/f stealth` | Enter stealth mode so you don't disable enemies' flight. |
-| `/f fly` | Toggle faction flight. See [Fly & Stealth](Factions-Fly.md). |
-| `/f check <walls/buffers/settings/leaderboard>` | Audit your own base. See [Defending Your Base](Factions-Defending.md). |
-| `/f money` / `/f bank` | Faction bank: `b`, `d <amount>`, `w <amount>`, `ff`, `fp`, `pf`. See [Money & Points](Factions-Money.md). |
-| `/f focus <player>` | Mark a player for your whole faction. |
-| `/f open` | Let anyone join without an invite. |
-| `/f paypal` | View your faction's PayPal link. |
-| `/f audit` | Show the faction activity log. |
-| `/f stuck` | Teleport out if you're trapped. |
 
+## Defence and movement
+
+| Command | What it does |
+|---|---|
+| `/f check <walls/buffers/settings/leaderboard>` | Audit your own base. See [Defending Your Base](Factions-Defending.md). |
+| `/f invsee <player>` | View a faction member's inventory. |
+| `/f fly` | Toggle faction flight. See [Fly & Stealth](Factions-Fly.md). |
+| `/f stealth` | Enter stealth mode so you don't disable enemies' flight. |
+| `/f checkpoint` | Set a faction checkpoint. |
+| `/f stuck` | Teleport out if you're trapped. |
 A handful of commands that appear in the plugin's own help text are **not installed** on this server — no `/f vault`, `/f weewoo`, `/f logout`, `/f wild`, `/f missions`, `/f shop`, `/f discord` or war banners. The full list is at the end of [Everything Else](Factions-Extras.md).
