@@ -23,7 +23,7 @@ In a section you can also **right-click** an item to sell it, or **shift-right-c
 ## Good to know
 
 - Items inside shulker boxes are **not** sold, so empty them first.
-- Spawners are not sold in the shop. See [Spawners](Making-Money-Spawners.md).
+- Buy spawners from `/specialshop`, not `/shop`. See [Spawners](Making-Money-Spawners.md).
 - Check an item in `/shop` to see its buy and sell price.
 - Sell prices are lower than buy prices, so don't buy and resell.
 - To sell to other players at your own price, use the [Auction House](Making-Money-Auction-House.md).
