@@ -26,6 +26,9 @@
 **Chat**
 
 - [Overview](Chat.md)
+- [InteractiveChat](Chat-InteractiveChat.md)
+- [LPC](Chat-LPC.md)
+- [Simple Voice Chat](Chat-Simple-Voice-Chat.md)
 
 **Making Money**
 
