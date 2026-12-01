@@ -1,6 +1,6 @@
 # Worlds
 
-You can play in the **Overworld** and the **Nether**. The End is disabled.
+You can play in the **Overworld** and the **Nether**. **The End** is closed for now and will open later.
 
 ## World borders
 
