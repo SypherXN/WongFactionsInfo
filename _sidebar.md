@@ -1,0 +1,21 @@
+- [Home](Home.md)
+- [How to Join](How-to-Join.md)
+
+**Factions**
+
+- [Overview](Factions.md)
+- [Commands](Factions-Commands.md)
+- [Land and Claims](Factions-Land-and-Claims.md)
+- [Power](Factions-Power.md)
+- [Ranks and Upgrades](Factions-Ranks-and-Upgrades.md)
+- [Money and Bank](Factions-Money.md)
+- [TNT Bank](Factions-TNT-Bank.md)
+- [Relations](Factions-Relations.md)
+
+**Mechanics**
+
+- [Explosions and Raiding](Factions-Explosions.md)
+- [Fly](Factions-Fly.md)
+- [Defending Your Base](Factions-Defending.md)
+- [Faction Top](Factions-Faction-Top.md)
+- [Other Commands](Factions-Extras.md)
