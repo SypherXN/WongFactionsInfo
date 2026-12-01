@@ -53,16 +53,46 @@ Rank 1 is there from the start and covers the ordinary ingredients. Each rank af
 
 | Rank | Level | Adds |
 |---|---|---|
-| 1 | 1 | the vanilla ingredients |
+| 1 | 1 | the vanilla ingredients, plus breeze rod, stone, slime block and cobweb |
 | 2 | 100 | carrot, slime ball, phantom membrane |
-| 3 | 200 | quartz |
+| 3 | 200 | quartz, rabbit's foot |
 | 4 | 350 | apple, rotten flesh |
 | 5 | 500 | brown mushroom, ink sac |
 | 6 | 750 | fern |
 | 7 | 900 | poisonous potato |
 | 8 | 1000 | golden apple |
 
-Those extra ingredients brew the potions vanilla has no recipe for: Haste, Dullness, Slow Falling, Absorption, Health Boost, Hunger, Nausea, Blindness, Saturation, Decay and Resistance. An ingredient above your rank cannot be brewed - the stand will not start.
+Those extra ingredients brew the potions vanilla has no recipe for: Haste, Dullness, Absorption, Health Boost, Hunger, Nausea, Blindness, Saturation, Decay and Resistance. An ingredient above your rank cannot be brewed - the stand will not start.
+
+## What the extra ingredients brew
+
+Each one goes into an **Awkward Potion**. Glowstone Dust makes the level II version and Redstone the extended one, as usual.
+
+| Ingredient | Level | Makes | Normal | II | Extended |
+|---|---|---|---|---|---|
+| Carrot | 100 | Haste | 180 s | 90 s | 360 s |
+| Slime Ball | 100 | Dullness (Mining Fatigue) | 180 s | 90 s | 360 s |
+| Quartz | 200 | Absorption | 90 s | 45 s | 180 s |
+| Apple | 350 | Health Boost | 90 s | 45 s | 180 s |
+| Rotten Flesh | 350 | Hunger | 45 s | 22.5 s | 90 s |
+| Brown Mushroom | 500 | Nausea | 22.5 s | 11.25 s | 45 s |
+| Ink Sac | 500 | Blindness | 11.25 s | 5.6 s | 22.5 s |
+| Fern | 750 | Saturation | 0.4 s | 0.2 s | 0.8 s |
+| Poisonous Potato | 900 | Decay (Wither) | 22.5 s | 11.25 s | 45 s |
+| Golden Apple | 1000 | Resistance | 22.5 s | 11.25 s | 45 s |
+
+Saturation is not a typo: it is 8 ticks in the config, so the potion is a curiosity rather than a buff.
+
+**Rabbit's Foot** and **Phantom Membrane** are gated the same way but brew the ordinary Leaping and Slow Falling, with vanilla durations.
+
+Four more sit in rank 1 with no level II or extended version:
+
+| Ingredient | Makes | Duration |
+|---|---|---|
+| Breeze Rod | Wind Charging | 180 s |
+| Stone | Infestation | 180 s |
+| Slime Block | Oozing | 180 s |
+| Cobweb | Weaving | 180 s |
 
 ## Commands
 
