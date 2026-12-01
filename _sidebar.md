@@ -1,6 +1,13 @@
 - [Home](Home.md)
 - [How to Join](How-to-Join.md)
 
+**General**
+
+- [Overview](General.md)
+- [Teleportation](General-Teleportation.md)
+- [PvP](General-PvP.md)
+- [Economy](General-Economy.md)
+
 **Factions**
 
 - [Overview](Factions.md)

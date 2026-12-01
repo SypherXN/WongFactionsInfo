@@ -67,7 +67,7 @@
           nav.querySelectorAll(':scope > p').forEach(function (heading) {
             var name = heading.textContent.trim();
             var list = heading.nextElementSibling;
-            if (!['Factions', 'Mechanics', 'Worlds', 'Chat', 'Making Money', 'Special Shop', 'Events', 'mcMMO', 'Gear', 'Gambling'].includes(name) ||
+            if (!['General', 'Factions', 'Mechanics', 'Worlds', 'Chat', 'Making Money', 'Special Shop', 'Events', 'mcMMO', 'Gear', 'Gambling'].includes(name) ||
                 !list || list.tagName !== 'UL') return;
             var group = document.createElement('details');
             var summary = document.createElement('summary');
