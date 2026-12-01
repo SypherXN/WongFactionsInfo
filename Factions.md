@@ -22,7 +22,7 @@ A faction is your team. By default **5 players** share a tag, a patch of protect
 - [Relations](Factions-Relations.md) - allies, enemies and who can hit or open what.
 - [Fly & Stealth](Factions-Fly.md) - faction flight, when it cuts out, and stealth.
 - [Defending Your Base](Factions-Defending.md) - `/f check`, the faction chest, the audit log and offline protection.
-- [Money & Points](Factions-Money.md) - the faction bank, what things cost and points.
+- [Money & Bank](Factions-Money.md) - the faction bank and what things cost.
 - [Everything Else](Factions-Extras.md) - rules, titles, focus, checkpoints, the map and what isn't installed.
 - [Faction Top](Factions-Faction-Top.md) - the leaderboards.
 

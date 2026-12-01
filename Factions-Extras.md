@@ -54,4 +54,4 @@ A few features that exist in other Factions servers are **not** installed here, 
 - no `/f discord`
 - no war banners (`/f banner`, `/f tpbanner`)
 
-See [Money & Points](Factions-Money.md) for the bank, and [Commands](Factions-Commands.md) for the full list.
+See [Money & Bank](Factions-Money.md) for the bank, and [Commands](Factions-Commands.md) for the full list.
