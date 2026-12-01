@@ -27,4 +27,4 @@ A small private factions server, run for friends who want a more relaxed take on
   - [Enchanting](Special-Shop-Enchanting.md) - black, white and transmog scrolls, and a name tag
   - [Miscellaneous](Special-Shop-Miscellaneous.md) - sand wand and lightning wand
   - [Crate Keys](Special-Shop-Crate-Keys.md) - five crate keys and the Envoy Flare
-- [Skills & Progression](Skills.md) - mcMMO skills, abilities, parties and leaderboards
+- [mcMMO](mcMMO.md) - 19 skills, levelling, abilities and parties

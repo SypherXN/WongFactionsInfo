@@ -48,9 +48,28 @@
 - [Notes, Bottles & Credits](Making-Money-Withdraw.md)
 - [Additional Tools](Making-Money-Additional-Tools.md)
 
-**Skills**
+**mcMMO**
 
-- [Skills & Progression](Skills.md)
+- [Overview](mcMMO.md)
+- [Mining](mcMMO-Mining.md)
+- [Excavation](mcMMO-Excavation.md)
+- [Woodcutting](mcMMO-Woodcutting.md)
+- [Herbalism](mcMMO-Herbalism.md)
+- [Fishing](mcMMO-Fishing.md)
+- [Swords](mcMMO-Swords.md)
+- [Axes](mcMMO-Axes.md)
+- [Unarmed](mcMMO-Unarmed.md)
+- [Maces](mcMMO-Maces.md)
+- [Spears](mcMMO-Spears.md)
+- [Archery](mcMMO-Archery.md)
+- [Crossbows](mcMMO-Crossbows.md)
+- [Tridents](mcMMO-Tridents.md)
+- [Acrobatics](mcMMO-Acrobatics.md)
+- [Taming](mcMMO-Taming.md)
+- [Repair](mcMMO-Repair.md)
+- [Salvage](mcMMO-Salvage.md)
+- [Smelting](mcMMO-Smelting.md)
+- [Alchemy](mcMMO-Alchemy.md)
 
 **Special Shop**
 
