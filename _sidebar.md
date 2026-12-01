@@ -39,3 +39,13 @@
 - [Mining](Making-Money-Mining.md)
 - [Auction House](Making-Money-Auction-House.md)
 - [Additional Tools](Making-Money-Additional-Tools.md)
+
+**Special Shop**
+
+- [Overview](Special-Shop.md)
+- [Basebuilding](Special-Shop-Basebuilding.md)
+- [Farming](Special-Shop-Farming.md)
+- [Spawners](Special-Shop-Spawners.md)
+- [Enchanting](Special-Shop-Enchanting.md)
+- [Miscellaneous](Special-Shop-Miscellaneous.md)
+- [Crate Keys](Special-Shop-Crate-Keys.md)

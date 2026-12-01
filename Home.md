@@ -15,3 +15,10 @@ A small private factions server, run for friends who want a more relaxed take on
   - [Mining](Making-Money-Mining.md) - ores and ingots
   - [Auction House](Making-Money-Auction-House.md) - sell to other players with `/ah`
   - [Additional Tools](Making-Money-Additional-Tools.md) - harvest, load chunks, collect drops, and auto-sell
+- [Special Shop](Special-Shop.md) - buy genbuckets, tools, farms, spawners, enchants and crate keys
+  - [Basebuilding](Special-Shop-Basebuilding.md) - genbuckets, builder and tray tools, wands, infinite water
+  - [Farming](Special-Shop-Farming.md) - harvester hoe, auto crafter, sell chest, storage, chunk collectors, chunk loader
+  - [Spawners](Special-Shop-Spawners.md) - 15 mob spawners to buy
+  - [Enchanting](Special-Shop-Enchanting.md) - black, white and transmog scrolls, and a name tag
+  - [Miscellaneous](Special-Shop-Miscellaneous.md) - sand wand and lightning wand
+  - [Crate Keys](Special-Shop-Crate-Keys.md) - five crate keys and the Envoy Flare
