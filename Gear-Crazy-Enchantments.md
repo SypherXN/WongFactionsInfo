@@ -27,7 +27,7 @@ Drag the book onto the item and drop it. The book rolls its success rate:
 - **Success** - the enchantment is added to the item.
 - **Failure** - the book is used up, and the destroy rate decides whether the item survives.
 
-An item holds **9 custom enchantments**. A Slot Crystal adds one more slot to an item. `/ce limit` tells you how many the item in your hand has and how many are left.
+An item holds **9 custom enchantments**. `/ce limit` tells you how many the item in your hand has and how many are left.
 
 ## Scrolls and dusts
 
@@ -39,7 +39,6 @@ An item holds **9 custom enchantments**. A Slot Crystal adds one more slot to an
 | **Magical Angel Dust** | Raises a book's success rate by 2-30%. |
 | **Magical Fixing Dust** | Lowers a book's destroy rate by 2-10%. |
 | **Mystery Dust** | Turns into a random dust when opened. |
-| **The Grand Scrambler** | Re-rolls a book's success and destroy rates. |
 
 Scrolls and dusts come from crates and envoys, and the Black and White Scrolls can be bought in the [Special Shop](Special-Shop-Enchanting.md).
 
@@ -54,7 +53,6 @@ Scrolls and dusts come from crates and envoys, and the Black and White Scrolls c
 | `/ce tinker` | Opens the Tinkerer, which recycles enchanted items and books into XP bottles |
 | `/ce blacksmith` | Opens the Blacksmith, where books and items are combined |
 | `/ce limit` | Shows the enchantment limit for the item in your hand |
-| `/ce procnotify` | Toggles messages when your enchantments trigger |
 
 ### Blacksmith
 
