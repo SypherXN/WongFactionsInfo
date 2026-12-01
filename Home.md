@@ -9,6 +9,7 @@ A small private factions server, run for friends who want a more relaxed take on
   - [Teleportation](General-Teleportation.md) - homes, spawn and warps
   - [PvP](General-PvP.md) - fighting other players
   - [Economy](General-Economy.md) - money and trading
+- [Utility](Utility.md) - handy everyday commands
 - [Factions](Factions.md) - what a faction is, land, power, ranks, leaderboards
 - [Worlds](Worlds.md) - world borders, the Nether, portals, and spawn
 - [Chat](Chat.md) - text chat and voice chat

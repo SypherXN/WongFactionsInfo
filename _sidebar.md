@@ -8,6 +8,10 @@
 - [PvP](General-PvP.md)
 - [Economy](General-Economy.md)
 
+**Utility**
+
+- [Utility](Utility.md)
+
 **Factions**
 
 - [Overview](Factions.md)
