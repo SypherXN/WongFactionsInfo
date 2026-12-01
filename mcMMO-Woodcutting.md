@@ -52,7 +52,16 @@ Unlocks at 300, with a second rank at 600. While Tree Feller is running it can t
 
 ## Leaf Blower
 
-Unlocks at 150. With an axe in hand, the non-wood parts of a tree - leaves, vines and the like - break instantly in one hit instead of taking the usual several. It is the leaf-clearing partner to Tree Feller: fell the trunk, then sweep the leaves.
+| | |
+|---|---|
+| Unlocks | Level 150 |
+| Requires | An axe in hand |
+| Effect | Leaves, vines and similar non-wood tree parts break in one hit |
+| Area | One block at a time |
+
+Chop a log and the trunk takes one hit; the leaves above it take several. Leaf Blower removes that second part of the job, so clearing a felled tree is a walk down the canopy at one hit per block.
+
+It pairs with Tree Feller: fell the trunk, then sweep the leaves.
 
 ## Commands
 
