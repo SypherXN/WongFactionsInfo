@@ -16,11 +16,10 @@ You set the relation **you want**. Allies only happen if both sides choose ally.
 | Relation | Max per faction |
 |---|---|
 | Ally | **1** |
-| Truce | **0** — truces are switched off entirely on this server |
 | Neutral | unlimited |
 | Enemy | unlimited |
 
-With a single ally slot, allying is a real commitment: you can only back one faction at a time. Truces are not available, so `/f truce <faction>` will not work — pick ally, neutral or enemy.
+With a single ally slot, allying is a real commitment: you can only back one faction at a time.
 
 ## What each relation means
 
@@ -28,7 +27,6 @@ With a single ally slot, allying is a real commitment: you can only back one fac
 |---|---|---|---|
 | Your faction | No | Yes, if their rank allows | Yes |
 | Ally | No | No (same as everyone else) | Yes |
-| Truce | In their own land only | No | Yes |
 | Neutral | In their own land only | No | Yes |
 | Enemy | Yes | No | Yes |
 

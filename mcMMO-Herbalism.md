@@ -65,7 +65,7 @@ Five ranks, at 200, 400, 600, 800 and 1000. It improves how much hunger crops an
 
 ## Other chances
 
-Two more rolls scale with your level the same way:
+Two more rolls scale with your level:
 
 | Chance | At level 1000 | Formula |
 |---|---|---|

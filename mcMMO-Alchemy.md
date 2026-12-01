@@ -83,7 +83,7 @@ Each one goes into an **Awkward Potion**. Glowstone Dust makes the level II vers
 
 Saturation lasts only **0.4 s**, so it is barely worth brewing.
 
-**Rabbit's Foot** and **Phantom Membrane** are gated the same way but brew the ordinary Leaping and Slow Falling, with vanilla durations.
+**Rabbit's Foot** and **Phantom Membrane** brew the ordinary Leaping and Slow Falling, with vanilla durations.
 
 Four more sit in rank 1 with no level II or extended version:
 
