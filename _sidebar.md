@@ -23,6 +23,10 @@
 
 - [Overview](Worlds.md)
 
+**Chat**
+
+- [Overview](Chat.md)
+
 **Making Money**
 
 - [Overview](Making-Money.md)

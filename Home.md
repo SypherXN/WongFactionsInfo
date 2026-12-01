@@ -7,6 +7,7 @@ A small private factions server, run for friends who want a more relaxed take on
 - [How to Join](How-to-Join.md) - get the IP, get whitelisted, get in
 - [Factions](Factions.md) - what a faction is, land, power, ranks, leaderboards
 - [Worlds](Worlds.md) - world borders, the Nether, portals, and spawn
+- [Chat](Chat.md) - text chat and voice chat
 - [Making Money](Making-Money.md) - ways to earn money
   - [Shop](Making-Money-Shop.md) - sell items with `/shop` and `/sellall`
   - [Spawners](Making-Money-Spawners.md) - stacked spawners and mob drops
