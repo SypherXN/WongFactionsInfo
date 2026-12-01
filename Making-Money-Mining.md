@@ -12,6 +12,5 @@ Mine, then run `/sellall`. Ingots can be sold too, so smelt first if the ingot p
 
 ## Tips
 
-- The Nether is 1:1 with the overworld on this server, so ancient debris and quartz are easy to reach.
+- The Nether is 1:1 with the Overworld on this server. See [Worlds](Worlds.md) for portal rules and border coordinates.
 - Faction land is protected, so mine in the wilderness or inside your own claims.
-- Both dimensions share a world border of 10,015 blocks.

@@ -19,6 +19,10 @@
 - [Fly](Factions-Fly.md)
 - [Defending Your Base](Factions-Defending.md)
 
+**Worlds**
+
+- [Overview](Worlds.md)
+
 **Making Money**
 
 - [Overview](Making-Money.md)
