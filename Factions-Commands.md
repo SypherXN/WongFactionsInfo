@@ -136,4 +136,3 @@ The **home** is your base - one per faction, and it has to be inside your own cl
 | `/f stealth` | Enter stealth mode so you don't disable enemies' flight. |
 | `/f checkpoint` | Set a faction checkpoint. |
 | `/f stuck` | Teleport out if you're trapped. |
-A handful of commands that appear in the plugin's own help text are **not installed** on this server — no `/f vault`, `/f weewoo`, `/f logout`, `/f wild`, `/f missions`, `/f shop`, `/f discord` or war banners. The full list is at the end of [Everything Else](Factions-Extras.md).
