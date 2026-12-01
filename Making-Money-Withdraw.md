@@ -1,4 +1,4 @@
-# Withdraw
+# Notes, Bottles & Credits
 
 **BeastWithdraw** turns vanilla XP and money from your personal balance into items. **BeastMcMMORedeem** handles mcMMO credits separately.
 

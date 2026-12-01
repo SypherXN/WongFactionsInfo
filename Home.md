@@ -18,7 +18,7 @@ A small private factions server, run for friends who want a more relaxed take on
   - [Farms](Making-Money-Farms.md) - crop and mob farms
   - [Mining](Making-Money-Mining.md) - ores and ingots
   - [Auction House](Making-Money-Auction-House.md) - sell to other players with `/ah`
-  - [Withdraw](Making-Money-Withdraw.md) - bottle XP, make bank notes, and spend mcMMO credits
+  - [Notes, Bottles & Credits](Making-Money-Withdraw.md) - bottle XP, make bank notes, and spend mcMMO credits
   - [Additional Tools](Making-Money-Additional-Tools.md) - harvest, load chunks, collect drops, and auto-sell
 - [Special Shop](Special-Shop.md) - buy genbuckets, tools, farms, spawners, enchants and crate keys
   - [Basebuilding](Special-Shop-Basebuilding.md) - genbuckets, builder and tray tools, wands, infinite water

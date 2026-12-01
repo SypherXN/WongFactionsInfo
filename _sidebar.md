@@ -45,7 +45,7 @@
 - [Farms](Making-Money-Farms.md)
 - [Mining](Making-Money-Mining.md)
 - [Auction House](Making-Money-Auction-House.md)
-- [Withdraw](Making-Money-Withdraw.md)
+- [Notes, Bottles & Credits](Making-Money-Withdraw.md)
 - [Additional Tools](Making-Money-Additional-Tools.md)
 
 **Special Shop**
