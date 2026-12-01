@@ -24,6 +24,7 @@
 | `/f autoclaim` | Claim every chunk you walk into. |
 | `/f autounclaim` | Unclaim every chunk you walk into, until you turn it off. |
 | `/f unclaim` | Unclaim the chunk you're standing in. |
+| `/f unclaimfill` | Unclaim a contiguous run of your claims, up to the server's limit. |
 | `/f unclaimall` | Unclaim everything. |
 | `/f map` | Show nearby claims on your map. |
 | `/f seechunk` | Draw the chunk border you're standing in. |
@@ -40,6 +41,10 @@
 | `/f warp <name>` | Use one of your faction's warps. |
 | `/f setwarp <name>` | Create a warp where you're standing. |
 | `/f delwarp <name>` | Delete a warp. |
+| `/f allywarp <faction> [warp] [password]` | Use a warp belonging to an allied or truced faction. |
+| `/f ahome <player>` | Send a faction member to their faction home. |
+
+`/f allywarp` also answers to `awarp` and `allyfwarp`. You need to be at least **truced** with the faction whose warp you're using.
 
 The **home** is your base - one per faction, and it has to be inside your own claims. **Warps** are extra named points, up to **5** per faction, free to set and use. The Warps upgrade in `/f upgrades` raises that to 6, 8 or 10.
 
@@ -60,6 +65,17 @@ The **home** is your base - one per faction, and it has to be inside your own cl
 | `/f owner <player>` | Hand over leadership. |
 | `/f role <player> <role>` | Set someone's role directly. |
 | `/f reserve <tag> <player>` | Reserve a faction tag for a player before they found it. |
+| `/f ban <player>` | Ban someone from your faction so they can't rejoin (leader). |
+| `/f unban <player>` | Lift a faction ban (leader). |
+| `/f banlist [faction]` | Show a faction's ban list. |
+
+## Chat
+
+| Command | What it does |
+|---|---|
+| `/f chat` | Talk in faction chat. |
+| `/f togglealliancechat` | Switch to ally chat, so only allies and truces see what you type. |
+| `/f global` | Toggle public chat off so you only see faction chats. |
 
 ## Diplomacy
 
@@ -85,14 +101,14 @@ The **home** is your base - one per faction, and it has to be inside your own cl
 | `/f perm` | Open the permissions editor. |
 | `/f upgrades` | Open the faction upgrades shop. |
 | `/f rules` | Show your faction's own rules (`add`, `set`, `remove`, `clear`). |
-| `/f chat` | Talk in faction chat. |
 | `/f notifications` | Toggle faction notifications. |
+| `/f sb` | Toggle the faction scoreboard. |
 | `/f chest` | Open your faction's virtual chest. It can't be raided. Starts at 1 row; the Faction Chest upgrade adds more. |
+| `/f viewchest <faction>` | Look inside another faction's chest. |
 | `/f checkpoint` | Set a faction checkpoint. |
 | `/f tnt` / `/f tnt add <amount>` / `/f tnt take <amount>` | Check, deposit into or withdraw from your faction's TNT bank. |
 | `/f tntfill <radius> <amount>` | Load every dispenser in range from the TNT bank. See [TNT Bank](Factions-TNT-Bank.md). |
 | `/f title <player> <title>` | Set a member's title (colour codes supported). |
-| `/f global` | Toggle public chat off so you only see faction chats. |
 | `/f invsee <player>` | View a faction member's inventory. |
 | `/f stealth` | Enter stealth mode so you don't disable enemies' flight. |
 | `/f fly` | Toggle faction flight. See [Fly & Stealth](Factions-Fly.md). |
