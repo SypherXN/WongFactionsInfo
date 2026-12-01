@@ -24,7 +24,7 @@ Levels run **1 to 1000** in Retro mode, and the XP curve is the same for every s
 
 ## Steel Arm Style
 
-Adds damage to your fists. There are 20 ranks: rank 2 at level 100, then a new rank every 50 levels up to rank 20 at 1000. The bonus rises with each rank. The config's fixed damage table is switched off here, so this page does not give a per-rank figure.
+Adds damage to your fists. There are 20 ranks: rank 2 at level 100, then a new rank every 50 levels up to rank 20 at 1000. The bonus rises with each rank.
 
 ## Arrow Deflect
 
@@ -83,7 +83,7 @@ Block Cracker is allowed in the config, so Berserk can also break weak blocks su
 
 ## Limit Break
 
-Ten ranks, one every 100 levels from 100 to 1000. Limit Break raises the damage ceiling on your hits, so a high-rank strike is not clipped before it lands. On this server it is **PvP only** - `AllowPVE` is false in the config, so it does nothing to mobs. The per-rank figures live in the plugin code rather than the server configs, so this page does not quote them.
+Ten ranks, one every 100 levels from 100 to 1000. Limit Break raises the damage ceiling on your hits, so a high-rank strike is not clipped before it lands. On this server it is **PvP only** - `AllowPVE` is false in the config, so it does nothing to mobs.
 
 ## Item pickup
 

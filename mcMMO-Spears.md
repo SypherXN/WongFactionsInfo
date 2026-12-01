@@ -66,11 +66,10 @@ A chance on each hit to trigger Momentum. It has ten ranks, and the chance goes 
 | 9 | 800 | 45% |
 | 10 | 950 | 50% |
 
-The server configs do not describe what Momentum does when it triggers.
 
 ## Limit Break
 
-Ten ranks, one every 100 levels from 100 to 1000. Limit Break raises the damage ceiling on your hits, so a high-rank strike is not clipped before it lands. On this server it is **PvP only** - `AllowPVE` is false in the config, so it does nothing to mobs. The per-rank figures live in the plugin code rather than the server configs, so this page does not quote them.
+Ten ranks, one every 100 levels from 100 to 1000. Limit Break raises the damage ceiling on your hits, so a high-rank strike is not clipped before it lands. On this server it is **PvP only** - `AllowPVE` is false in the config, so it does nothing to mobs.
 
 ## Commands
 

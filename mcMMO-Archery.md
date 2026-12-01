@@ -91,7 +91,7 @@ It maxes at **100% on level 1000**.
 
 Limit Break adds damage to arrows that hit players in heavy armour. The raw bonus is your rank, so rank 10 is 10 damage before the armour adjustment. It is then scaled by the target's armour quality: **×0.25** for leather-tier, going up to **×1.00** for diamond and netherite. It ranks up every 100 levels.
 
-Limit Break is PvP only here - `AllowPVE` is false in the server config.
+It is PvP only on this server, so it does nothing to mobs.
 
 ## Commands
 

@@ -19,4 +19,4 @@ Player-created XP bottles and bank notes have a **5% redemption tax**. To send s
 
 mcMMO credits are separate from vanilla XP. Use `/mcmmocredits` to check your balance, then run `/mcmmoredeem`, choose a skill, and select how many credits to spend. **One credit adds one level** to the chosen skill, up to its configured cap.
 
-You can send unspent credits directly with `/mcmmoredeem send <player> <amount>`. The recipient can then spend them in their own redeem menu. Credits and existing skill levels can't be withdrawn into items on this server, so you can't list them on the Auction House.
+You can send unspent credits directly with `/mcmmoredeem send <player> <amount>`. The recipient can then spend them in their own redeem menu.

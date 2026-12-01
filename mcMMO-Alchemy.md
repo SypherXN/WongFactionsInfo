@@ -81,7 +81,7 @@ Each one goes into an **Awkward Potion**. Glowstone Dust makes the level II vers
 | Poisonous Potato | 900 | Decay (Wither) | 22.5 s | 11.25 s | 45 s |
 | Golden Apple | 1000 | Resistance | 22.5 s | 11.25 s | 45 s |
 
-Saturation is not a typo: it is 8 ticks in the config, so the potion is a curiosity rather than a buff.
+Saturation lasts only **0.4 s**, so it is barely worth brewing.
 
 **Rabbit's Foot** and **Phantom Membrane** are gated the same way but brew the ordinary Leaping and Slow Falling, with vanilla durations.
 

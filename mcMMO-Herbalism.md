@@ -63,9 +63,9 @@ so 100% at 1000. While Green Terra is active it always fires, whatever the roll.
 
 Five ranks, at 200, 400, 600, 800 and 1000. It improves how much hunger crops and other food restore.
 
-## Other chances in the config
+## Other chances
 
-These appear in the server config, but no unlock level is set for them in the rank file.
+Two more rolls scale with your level the same way:
 
 | Chance | At level 1000 | Formula |
 |---|---|---|

@@ -40,7 +40,6 @@ Right-click while holding a shovel to ready it, then dig to trigger it.
 
 Archaeology is the treasure side of Excavation. It starts at level 1 and ranks up eight times, at 250, 350, 500, 650, 750, 850 and **1000**. Rank 8 is the maximum level.
 
-The server config does not set a drop chance for Archaeology, so the per-rank odds are not listed here.
 
 ## Commands
 

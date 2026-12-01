@@ -45,7 +45,7 @@ Dodge halves the damage of a hit that would otherwise land. The chance is 0.02% 
 | 500 | 10% |
 | 1000 | 20% |
 
-It maxes at **20% on level 1000**. Dodge covers lightning as well: `Prevent_Dodge_Lightning` is false in the server config.
+It maxes at **20% on level 1000**. Dodge covers lightning as well.
 
 ## Commands
 
