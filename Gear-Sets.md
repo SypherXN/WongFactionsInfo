@@ -1,17 +1,17 @@
 # Gear Sets
 
-Six armour sets, four pieces each. A set only works when **all four pieces are worn at once** - three pieces do nothing. Every set is leather, so the trade is protection for the effect.
+Six armour sets, four pieces each. They look like dyed leather but offer **better protection than netherite**. The set bonuses only activate when you wear all four matching pieces.
 
 ## The sets
 
-| Set | Damage dealt | Damage taken | Extra |
-|---|---|---|---|
-| **Yeti** | +10% | -10% | - |
-| **Phantom** | +25% | - | Speed IV |
-| **Yijki** | - | -20% | - |
-| **Traveller** | +35% | - | - |
-| **Grinder** | - | - | +25% damage to mobs, double mob XP, double common mob drops |
-| **Ranger** | - | -5% | +30% bow damage, Speed IV |
+| Set | Colour | Damage dealt | Damage taken | Extra |
+|---|---|---|---|---|
+| **Yeti** | Ice blue | +10% | -10% | - |
+| **Phantom** | Red | +25% | - | Speed IV |
+| **Yijki** | Gold | - | -20% | - |
+| **Traveller** | Purple | +35% | - | - |
+| **Grinder** | Orange | - | - | +25% damage to mobs, double mob XP, double common mob drops |
+| **Ranger** | Green | - | -5% | +30% bow damage, Speed IV |
 
 - **Damage dealt** is extra damage in PvP.
 - **Damage taken** is less damage from hits.
@@ -26,7 +26,7 @@ You do not have to own the whole set to start it - pieces drop individually from
 
 ## The look
 
-While a set is complete, matching coloured particles drift around you and the pieces are tinted and named in the set colour: ice blue for Yeti, red for Phantom, gold for Yijki, purple for Traveller, orange for Grinder and green for Ranger. The aura stops as soon as a piece comes off.
+The pieces are tinted and named in the set colour. While you wear the full set, matching particles drift around you. The aura stops as soon as a piece comes off.
 
 ## Good to know
 
