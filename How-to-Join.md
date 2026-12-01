@@ -13,10 +13,6 @@ If you'd rather play with the server's modpack, ask Wong for the modpack **zip**
 3. Click **Import** (or drag the zip onto the CurseForge window) and select the zip Wong sent you.
 4. Wait for it to unpack the mods, then launch that profile.
 
-You'll need to unzip it somewhere you can find again — CurseForge imports from the zip itself, so keep the file until the profile is created.
-
-Playing through that profile keeps your mods matched to the server. If you skip this, you can still join with vanilla or your own client.
-
 **3. Add the server**
 
 Open `Multiplayer` → `Add Server` → paste the IP into *Server Address* → `Join Server`.
