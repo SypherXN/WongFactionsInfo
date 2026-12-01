@@ -79,11 +79,11 @@ Right-click with an empty hand to ready it, then hit something to trigger it.
 | Cooldown | 240 seconds |
 | Effect | Unarmed damage × 1.5 on every hit, on top of your normal damage |
 
-Block Cracker is allowed in the config, so Berserk can also break weak blocks such as stone bricks.
+Berserk can also break weak blocks such as stone bricks.
 
 ## Limit Break
 
-Ten ranks, one every 100 levels from 100 to 1000. Limit Break raises the damage ceiling on your hits, so a high-rank strike is not clipped before it lands. On this server it is **PvP only** - `AllowPVE` is false in the config, so it does nothing to mobs.
+Ten ranks, one every 100 levels from 100 to 1000. Limit Break raises the damage ceiling on your hits, so a high-rank strike is not clipped before it lands. On this server it is **PvP only**, so it does nothing to mobs.
 
 ## Item pickup
 

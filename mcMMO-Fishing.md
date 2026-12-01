@@ -4,7 +4,7 @@ Fishing levels from catching things with a rod. It gives better treasure, faster
 
 ## How you level it
 
-Every catch gives Fishing XP. There is no cap on levels from the server config.
+Every catch gives Fishing XP. There is no cap on levels.
 
 ## Levels and XP
 
