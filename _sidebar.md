@@ -19,3 +19,7 @@
 - [Defending Your Base](Factions-Defending.md)
 - [Faction Top](Factions-Faction-Top.md)
 - [Other Commands](Factions-Extras.md)
+
+**Making Money**
+
+- [Overview](Making-Money.md)
