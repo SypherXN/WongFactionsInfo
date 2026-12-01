@@ -19,7 +19,7 @@
 - [Fly](Factions-Fly.md)
 - [Defending Your Base](Factions-Defending.md)
 
-**[Making Money](Making-Money.md)**
+**Making Money**
 
 - [Overview](Making-Money.md)
 - [Shop](Making-Money-Shop.md)
