@@ -1,6 +1,6 @@
 # Crates
 
-**CrazyCrates** runs five crates at spawn: Common, Unique, Elite, Ultimate and Legendary. Right-click a crate to preview its prizes. With the matching physical key in your inventory, left-click the crate to use the key and roll a prize.
+**CrazyCrates** runs five crates: Common, Unique, Elite, Ultimate and Legendary. Take your keys to the crate area with `/warp crates` to open them. Right-click a crate to preview its prizes. With the matching physical key in your inventory, left-click the crate to use the key and roll a prize.
 
 ## Where to get keys
 
