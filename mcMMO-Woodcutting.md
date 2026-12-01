@@ -52,7 +52,7 @@ Unlocks at 300, with a second rank at 600. While Tree Feller is running it can t
 
 ## Leaf Blower
 
-Unlocks at 150. Shearing leaves clears them far faster than normal: instead of one leaf block per click, the cluster around it goes at once.
+Unlocks at 150. With an axe in hand, the non-wood parts of a tree - leaves, vines and the like - break instantly in one hit instead of taking the usual several. It is the leaf-clearing partner to Tree Feller: fell the trunk, then sweep the leaves.
 
 ## Commands
 
