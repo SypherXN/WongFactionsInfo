@@ -53,6 +53,8 @@ Scrolls and dusts come from crates and envoys, and the Black and White Scrolls c
 | `/ce tinker` | Opens the Tinkerer, which recycles enchanted items and books into XP bottles |
 | `/ce blacksmith` | Opens the Blacksmith, where books and items are combined |
 | `/ce limit` | Shows the enchantment limit for the item in your hand |
+| `/ce info` | Opens the menu to browse custom enchantments |
+| `/ce info <enchantment>` | Looks up a specific custom enchantment by name |
 
 ### Blacksmith
 
