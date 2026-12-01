@@ -37,6 +37,10 @@
     .search .results-panel { background: var(--bg-soft); border-color: #2a2536; }
     .search .matching-post:hover { background: var(--accent-soft); }
     .app-name-link { color: var(--accent) !important; }
+    .sidebar-nav details { margin: 1em 0; }
+    .sidebar-nav summary { cursor: pointer; font-weight: 700; }
+    .sidebar-nav summary:hover { color: var(--accent); }
+    .sidebar-nav summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   </style>
 </head>
 <body>
@@ -54,7 +58,30 @@
         placeholder: 'Search the docs…',
         noData: 'Nothing found.'
       },
-      copyCode: { buttonText: 'Copy' }
+      copyCode: { buttonText: 'Copy' },
+      plugins: [function (hook) {
+        var states = {};
+        hook.doneEach(function () {
+          var nav = document.querySelector('.sidebar-nav');
+          if (!nav) return;
+          nav.querySelectorAll(':scope > p').forEach(function (heading) {
+            var name = heading.textContent.trim();
+            var list = heading.nextElementSibling;
+            if (!['Factions', 'Mechanics', 'Making Money'].includes(name) ||
+                !list || list.tagName !== 'UL') return;
+            var group = document.createElement('details');
+            var summary = document.createElement('summary');
+            summary.textContent = name;
+            summary.addEventListener('click', function (event) {
+              event.stopPropagation();
+              states[name] = !group.open;
+            });
+            group.open = !!list.querySelector('li.active') || states[name] !== false;
+            heading.replaceWith(group);
+            group.append(summary, list);
+          });
+        });
+      }]
     };
   </script>
   <script src="//cdn.jsdelivr.net/npm/docsify@4"></script>
