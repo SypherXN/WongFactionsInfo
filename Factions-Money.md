@@ -30,6 +30,15 @@ Factions has its own bank, separate from your EssentialsX balance, and it pays f
 
 You start with $5,000, so founding a faction means saving up first — joining someone else's is free.
 
+## Faction chest
+
+| Command | What it does |
+|---|---|
+| `/f chest` | Opens your faction's shared virtual chest |
+| `/f viewchest <faction>` | Looks inside another faction's chest |
+
+The faction chest is storage the whole faction shares, and it isn't a block in the world, so it **can't be raided**. It starts at **1 row**, and the Faction Chest upgrade in `/f upgrades` adds more. See [Ranks & Upgrades](Factions-Ranks-and-Upgrades.md). Like the bank, it is faction-wide, so only keep in it what you'd trust your whole faction with.
+
 ## Getting money in
 
 Faction money comes from players: sell to `/shop` (EconomyShopGUI), win events, or have members deposit.
