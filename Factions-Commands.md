@@ -27,6 +27,7 @@
 | `/f unclaimfill` | Unclaim a contiguous run of your claims, up to the server's limit. |
 | `/f unclaimall` | Unclaim everything. |
 | `/f map` | Show nearby claims on your map. |
+| `/f map on` / `/f map off` | Turn the auto-updating map on or off as you walk. |
 | `/f seechunk` | Draw the chunk border you're standing in. |
 | `/f showclaims` | List all of your faction's claims. |
 
@@ -43,12 +44,14 @@
 | `/f delwarp <name>` | Delete a warp. |
 | `/f allywarp <faction> [warp] [password]` | Use a warp belonging to an allied or truced faction. |
 | `/f ahome <player>` | Send a faction member to their faction home. |
+| `/f checkpoint set` | Set a faction checkpoint in your own claims or the wilderness. |
+| `/f checkpoint` | Teleport back to your faction checkpoint. |
 
 `/f allywarp` also answers to `awarp` and `allyfwarp`. You need to be at least **truced** with the faction whose warp you're using.
 
 The **home** is your base - one per faction, and it has to be inside your own claims. **Warps** are extra named points, up to **5** per faction, free to set and use. The Warps upgrade in `/f upgrades` raises that to 6, 8 or 10.
 
-`/f home` has a **15-second warmup**, warps **10 seconds**. Leaders decide who can set and use them with `/f perm`.
+`/f home` has a **15-second warmup**, warps and checkpoints **10 seconds**. Leaders decide who can set and use homes and warps with `/f perm`. See [Land & Claims](Factions-Land-and-Claims.md#checkpoints) for checkpoint permissions.
 
 ## Roster management
 
@@ -78,6 +81,7 @@ The **home** is your base - one per faction, and it has to be inside your own cl
 | `/f logins` | Toggle login/logout notifications for your faction members. |
 | `/f rally` | Send your coordinates to the whole faction as a rally point. |
 | `/f global` | Toggle public chat off so you only see faction chats. |
+| `/f title <player> [title]` | Set a member's title, shown next to their name. Leave out the title to clear it. See [Ranks & Upgrades](Factions-Ranks-and-Upgrades.md#titles). |
 
 ## Diplomacy
 
@@ -113,8 +117,7 @@ The **home** is your base - one per faction, and it has to be inside your own cl
 | `/f perm` | Open the permissions editor. |
 | `/f upgrades` | Open the faction upgrades shop. |
 | `/f open` | Let anyone join without an invite. |
-| `/f title <player> <title>` | Set a member's title (colour codes supported). |
-| `/f focus <player>` | Mark a player for your whole faction. |
+| `/f focus <player>` | Mark a target for your faction. See [Defending Your Base](Factions-Defending.md#focus) for how to show or clear the marker. |
 
 ## Storage and bank
 
@@ -134,5 +137,4 @@ The **home** is your base - one per faction, and it has to be inside your own cl
 | `/f invsee <player>` | View a faction member's inventory. |
 | `/f fly` | Toggle faction flight. See [Fly & Stealth](Factions-Fly.md). |
 | `/f stealth` | Enter stealth mode so you don't disable enemies' flight. |
-| `/f checkpoint` | Set a faction checkpoint. |
 | `/f stuck` | Teleport out if you're trapped. |

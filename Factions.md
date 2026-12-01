@@ -14,16 +14,15 @@ A faction is your team. By default **5 players** share a tag, a patch of protect
 ## Pages
 
 - [Commands](Factions-Commands.md) - every faction command, grouped by what you're trying to do.
-- [Land & Claims](Factions-Land-and-Claims.md) - claiming, unclaiming, who can build where.
+- [Land & Claims](Factions-Land-and-Claims.md) - claiming, unclaiming, checkpoints, who can build where.
 - [Power](Factions-Power.md) - how power works and why it matters.
-- [Ranks & Upgrades](Factions-Ranks-and-Upgrades.md) - roles, promotions and `/f upgrades`.
+- [Ranks & Upgrades](Factions-Ranks-and-Upgrades.md) - roles, promotions, titles and `/f upgrades`.
 - [TNT Bank](Factions-TNT-Bank.md) - the faction TNT bank, `/f tnt` and `/f tntfill`.
 - [Explosions & TNT](Factions-Explosions.md) - where TNT goes off and what water can't break.
 - [Relations](Factions-Relations.md) - allies, enemies and who can hit or open what.
 - [Fly & Stealth](Factions-Fly.md) - faction flight, when it cuts out, and stealth.
-- [Defending Your Base](Factions-Defending.md) - `/f check`, the faction chest, the audit log and offline protection.
+- [Defending Your Base](Factions-Defending.md) - `/f check`, the faction chest, the audit log, offline protection and focus.
 - [Money & Bank](Factions-Money.md) - the faction bank and what things cost.
-- [Everything Else](Factions-Extras.md) - rules, titles, focus, checkpoints, the map and what isn't installed.
 - [Faction Top](Factions-Faction-Top.md) - the leaderboards.
 
 ## Which plugin does what

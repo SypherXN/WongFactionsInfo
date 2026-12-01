@@ -1,6 +1,6 @@
 # Defending Your Base
 
-Everything on this page is about finding and closing the holes in a claim before someone else does.
+Check your claims for gaps, keep valuables safe, and mark a raider for your faction to track.
 
 ## Check your walls: `/f check`
 
@@ -24,6 +24,15 @@ Anything you can't afford to lose goes here rather than in a world chest — bec
 ## Faction log: `/f audit`
 
 Shows the faction's activity log — who joined, left, was kicked, was promoted, who claimed or unclaimed land. Requires the `audit` permission in `/f perm`. Check it when land or members change unexpectedly.
+
+## Focus
+
+`/f focus <player>` marks one player as your faction's focus. The marker requires the faction scoreboard, which is off by default. Turn it on with `/f sb`.
+
+Use it to call a target in a fight, or to keep track of a raider.
+
+- You can't focus members of your own faction.
+- Run `/f focus` on the same player again to clear the focus.
 
 ## Notification and access switches
 

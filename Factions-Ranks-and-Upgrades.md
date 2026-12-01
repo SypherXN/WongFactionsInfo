@@ -22,6 +22,10 @@ Everyone joins as a **Recruit**. The leader and co-leaders can promote people, u
 Making someone a leader is not something you can undo from the role menu, so be sure.
 Co-leaders can also disband a faction - only the leader can hand it over.
 
+## Titles
+
+`/f title <player> [title]` sets a member's cosmetic title, the text shown next to their name. Leave out the title to clear it.
+
 ## Custom permissions
 
 The rank table above is only the starting point. A leader can change what any rank is allowed to do, and what allies, truces, neutrals and enemies are allowed to do in your land, using `/f perm`.

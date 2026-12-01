@@ -41,6 +41,7 @@ How much land a faction can hold is limited by its power, at **one chunk per poi
 | `/f lookup <faction>` | Counts how many chunks a faction has claimed — `Found 42 Claimed Chunk(s) for <faction>` |
 | `/f near` | Lists the factions whose land is closest to you |
 | `/f map` | Shows nearby claims on a map grid |
+| `/f map on` / `/f map off` | Turns the auto-updating map on or off as you walk |
 
 ## Homes and warps
 
@@ -57,6 +58,15 @@ How much land a faction can hold is limited by its power, at **one chunk per poi
 The **home** is your base: one per faction, and it can only be set inside land you've claimed. **Warps** are extra named teleport points for things like a farm or a cannon bay. You get **5** per faction, they're free to set and use, and the Warps upgrade in `/f upgrades` raises the limit to 6, 8 or 10.
 
 Teleporting has a warmup: **15 seconds** for `/f home`, **10 seconds** for warps. A warp can have a password (`/f setwarp <name> password=<password>`). Leaders decide which ranks can set and use homes and warps with `/f perm`. You also can't use a home while an enemy is within 32 blocks. See [Relations](Factions-Relations.md) for that and for warping to an ally's warps.
+
+## Checkpoints
+
+| Command | What it does |
+|---|---|
+| `/f checkpoint set` | Sets a faction checkpoint where you're standing, in your own claims or in the wilderness |
+| `/f checkpoint` | Teleports you back to the checkpoint, after a **10-second warmup** |
+
+The faction leader can set a checkpoint. For other members, setting it also checks the Set Warp permission in `/f perm`.
 
 ## Who can build where
 
