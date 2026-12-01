@@ -42,12 +42,12 @@
 | `/f warp <name>` | Use one of your faction's warps. |
 | `/f setwarp <name>` | Create a warp where you're standing. |
 | `/f delwarp <name>` | Delete a warp. |
-| `/f allywarp <faction> [warp] [password]` | Use a warp belonging to an allied or truced faction. |
+| `/f allywarp <faction> [warp] [password]` | Use a warp belonging to an allied faction. |
 | `/f ahome <player>` | Send a faction member to their faction home. |
 | `/f checkpoint set` | Set a faction checkpoint in your own claims or the wilderness. |
 | `/f checkpoint` | Teleport back to your faction checkpoint. |
 
-`/f allywarp` also answers to `awarp` and `allyfwarp`. You need to be at least **truced** with the faction whose warp you're using.
+`/f allywarp` also answers to `awarp` and `allyfwarp`. You need to be allied with the faction whose warp you're using.
 
 The **home** is your base - one per faction, and it has to be inside your own claims. **Warps** are extra named points, up to **5** per faction, free to set and use. The Warps upgrade in `/f upgrades` raises that to 6, 8 or 10.
 
@@ -77,7 +77,7 @@ The **home** is your base - one per faction, and it has to be inside your own cl
 | Command | What it does |
 |---|---|
 | `/f chat` | Talk in faction chat. |
-| `/f togglealliancechat` | Switch to ally chat, so only allies and truces see what you type. |
+| `/f togglealliancechat` | Switch to ally chat, so only your allies see what you type. |
 | `/f logins` | Toggle login/logout notifications for your faction members. |
 | `/f rally` | Send your coordinates to the whole faction as a rally point. |
 | `/f global` | Toggle public chat off so you only see faction chats. |
@@ -88,7 +88,6 @@ The **home** is your base - one per faction, and it has to be inside your own cl
 | Command | What it does |
 |---|---|
 | `/f ally <faction>` | Request or accept an alliance. |
-| `/f truce <faction>` | Request or accept a truce. |
 | `/f neutral <faction>` | Set neutral standing. |
 | `/f enemy <faction>` | Mark a faction as an enemy. |
 | `/f friendlyfire` | Toggle friendly fire between members. |
