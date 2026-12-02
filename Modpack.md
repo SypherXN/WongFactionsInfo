@@ -34,7 +34,7 @@ All of these mods are allowed on the server, including the Litematica Printer.
 
 | Mod | What it does |
 |---|---|
-| Xaero's Minimap | A minimap with waypoints |
+| Xaero's Minimap | A minimap with waypoints. Players are hidden in the pack config |
 | Xaero's World Map | A full map of the areas you've explored |
 
 ## Interface and quality of life
