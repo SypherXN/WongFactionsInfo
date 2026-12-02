@@ -21,6 +21,12 @@ The TNT-through-waterlogging exploit is **not** blocked on this server, so a wat
 
 Water itself can't be used to break redstone: repeaters, comparators, redstone torches and redstone dust are all protected from water destruction inside claims.
 
+## Which drops survive explosions?
+
+**ItemGuard** protects certain dropped items from explosions, fire, and lava. If a chest breaks during a raid, protected items such as spawners, enchanted books, shulker boxes, and diamond or netherite armour can survive another blast. Not every item is protected.
+
+Pick up loot promptly: protected drops still despawn after the usual five minutes and can still be lost to the void.
+
 ## Other territory restrictions
 
 | Thing | Rule |
