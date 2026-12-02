@@ -1,6 +1,6 @@
 # Modpack
 
-The server modpack is optional. It is a Fabric pack for **Minecraft 26.2** with 33 client mods. To install it, see [How to Join](How-to-Join.md). It's shared as a Modrinth `.mrpack` file. Give it at least 4 GB of RAM.
+The server modpack is optional. It is a Fabric pack for **Minecraft 26.2** with 37 client mods. To install it, see [How to Join](How-to-Join.md). It's shared as a Modrinth `.mrpack` file. Give it at least 4 GB of RAM.
 
 All of these mods are allowed on the server, including the Litematica Printer.
 
@@ -17,6 +17,7 @@ All of these mods are allowed on the server, including the Litematica Printer.
 | Entity Culling | Skips drawing mobs you can't see |
 | Lithium | Optimizes game logic |
 | FerriteCore | Lower memory use |
+| Dynamic FPS | Drops FPS when the game is unfocused or idle |
 
 ## Building and schematics
 
@@ -48,6 +49,8 @@ All of these mods are allowed on the server, including the Litematica Printer.
 | Inventory Essentials | Better inventory handling |
 | Mouse Tweaks | Faster item moving with the mouse |
 | Controlling | A searchable key bindings menu |
+| Shulker Box Tooltip | Preview shulker box contents on hover |
+| Mod Menu | Lists installed mods and opens their config screens |
 
 ## Other
 
@@ -56,6 +59,7 @@ All of these mods are allowed on the server, including the Litematica Printer.
 | Simple Voice Chat | Proximity voice chat. See [Simple Voice Chat](Chat-Simple-Voice-Chat.md) |
 | Simple World Downloader | Saves a copy of the world you're in |
 | Replay Mod | Records gameplay so you can watch it back, for example cannon shots |
+| Sound Physics Remastered | Realistic sound occlusion and reverb |
 
 ## Libraries
 
