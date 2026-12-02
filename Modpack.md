@@ -2,7 +2,7 @@
 
 The server modpack is optional. It is a Fabric pack for **Minecraft 26.2**. To install it, see [How to Join](How-to-Join.md). It's shared as a Modrinth `.mrpack` file. Give it at least 4 GB of RAM.
 
-The next pack export is planned to include 44 client mods. Ping Display, Vanilla Keybind Manager, and Cubes Without Borders may be missing from earlier exports.
+The next pack export is planned to include 45 client mods. Ping Display, Vanilla Keybind Manager, Cubes Without Borders, and More Chat History may be missing from earlier exports.
 
 All of these mods are allowed on the server, including the Litematica Printer.
 
@@ -55,6 +55,7 @@ All of these mods are allowed on the server, including the Litematica Printer.
 | Controlling | A searchable key bindings menu |
 | Vanilla Keybind Manager | Finds conflicts between Minecraft controls and MaLiLib hotkeys. Open it with `]` + `C` |
 | Ping Display | Shows numeric ping in the Tab player list |
+| [More Chat History](https://modrinth.com/mod/morechathistory) | Extends chat scrollback from 100 to 16,384 messages without changing chat formatting |
 | Shulker Box Tooltip | Preview shulker box contents on hover |
 | Tooltip Scroll | Scroll through tall item tooltips with the mouse wheel |
 | Mod Menu | Lists installed mods and opens their config screens |
