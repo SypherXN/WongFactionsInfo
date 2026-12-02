@@ -1,6 +1,8 @@
 # Modpack
 
-The server modpack is optional. It is a Fabric pack for **Minecraft 26.2** with 41 client mods. To install it, see [How to Join](How-to-Join.md). It's shared as a Modrinth `.mrpack` file. Give it at least 4 GB of RAM.
+The server modpack is optional. It is a Fabric pack for **Minecraft 26.2**. To install it, see [How to Join](How-to-Join.md). It's shared as a Modrinth `.mrpack` file. Give it at least 4 GB of RAM.
+
+The next pack export is planned to include 44 client mods. Ping Display, Vanilla Keybind Manager, and Cubes Without Borders may be missing from earlier exports.
 
 All of these mods are allowed on the server, including the Litematica Printer.
 
@@ -19,6 +21,7 @@ All of these mods are allowed on the server, including the Litematica Printer.
 | FerriteCore | Lower memory use |
 | Dynamic FPS | Drops FPS when the game is unfocused or idle |
 | Bobby | Caches visited server chunks locally for higher render distance |
+| Cubes Without Borders | Adds borderless fullscreen for easier Alt-Tab |
 
 ## Building and schematics
 
@@ -50,6 +53,8 @@ All of these mods are allowed on the server, including the Litematica Printer.
 | Inventory Essentials | Better inventory handling |
 | Mouse Tweaks | Faster item moving with the mouse |
 | Controlling | A searchable key bindings menu |
+| Vanilla Keybind Manager | Finds conflicts between Minecraft controls and MaLiLib hotkeys. Open it with `]` + `C` |
+| Ping Display | Shows numeric ping in the Tab player list |
 | Shulker Box Tooltip | Preview shulker box contents on hover |
 | Tooltip Scroll | Scroll through tall item tooltips with the mouse wheel |
 | Mod Menu | Lists installed mods and opens their config screens |
