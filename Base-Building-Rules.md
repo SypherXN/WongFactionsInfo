@@ -1,0 +1,6 @@
+# Base Building Rules
+
+- **Main base:** The main base can be at most **3×3 chunks**.
+- **Defences:** You can build defences up to **10 chunks out from the base wall on each side**.
+- **Spawners:** Place spawners only inside the main base’s **3×3 chunk area**, not in the surrounding defences.
+- **Defences must be breakable:** Don’t use bugs, exploits, or interactions between server mechanics to make a defence unbreakable by normal, allowed raiding methods.

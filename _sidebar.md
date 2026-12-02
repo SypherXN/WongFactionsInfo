@@ -32,6 +32,7 @@
 **Base Building**
 
 - [Overview](Base-Building.md)
+- [Rules](Base-Building-Rules.md)
 - [Defending Your Base](Factions-Defending.md)
 
 **Worlds**
