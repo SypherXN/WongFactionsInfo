@@ -1,5 +1,6 @@
 - [Home](Home.md)
 - [How to Join](How-to-Join.md)
+- [Modpack](Modpack.md)
 
 **Rules**
 

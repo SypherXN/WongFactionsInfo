@@ -1,6 +1,6 @@
 # General Rules
 
-- **No hacking.** Don't use hacked clients, cheats, or X-ray. The server modpack is allowed.
+- **No hacking.** Don't use hacked clients, cheats, or X-ray. The [server modpack](Modpack.md) is allowed, including the Litematica Printer.
 - **Auto clickers are allowed.** Auto clickers are the only automation permitted. Other macros that play for you are not.
 - **No block glitching.** Don't glitch through, into, or out of blocks, including to get past claims or defences.
 - **No alt accounts.** Play on one Minecraft account only.
