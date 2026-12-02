@@ -1,6 +1,6 @@
 # Modpack
 
-The server modpack is optional. It is a Fabric pack for **Minecraft 26.2** with 37 client mods. To install it, see [How to Join](How-to-Join.md). It's shared as a Modrinth `.mrpack` file. Give it at least 4 GB of RAM.
+The server modpack is optional. It is a Fabric pack for **Minecraft 26.2** with 39 client mods. To install it, see [How to Join](How-to-Join.md). It's shared as a Modrinth `.mrpack` file. Give it at least 4 GB of RAM.
 
 All of these mods are allowed on the server, including the Litematica Printer.
 
@@ -18,6 +18,7 @@ All of these mods are allowed on the server, including the Litematica Printer.
 | Lithium | Optimizes game logic |
 | FerriteCore | Lower memory use |
 | Dynamic FPS | Drops FPS when the game is unfocused or idle |
+| Bobby | Caches visited server chunks locally for higher render distance |
 
 ## Building and schematics
 
@@ -50,6 +51,7 @@ All of these mods are allowed on the server, including the Litematica Printer.
 | Mouse Tweaks | Faster item moving with the mouse |
 | Controlling | A searchable key bindings menu |
 | Shulker Box Tooltip | Preview shulker box contents on hover |
+| Tooltip Scroll | Scroll through tall item tooltips with the mouse wheel |
 | Mod Menu | Lists installed mods and opens their config screens |
 
 ## Other
