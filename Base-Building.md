@@ -23,3 +23,19 @@ Falling blocks cannot settle in that layer, pistons cannot move blocks into or o
 ## Ender chest storage
 
 **EnderChestGuard** blocks storing shulker boxes, dyed or undyed, in ender chests. You can still take out boxes already stored there. Empty a shulker box and store its contents separately if you need to keep them in your ender chest.
+
+## Tools
+
+Open `/specialshop` and choose [Basebuilding](Special-Shop-Basebuilding.md) for these tools:
+
+| Tool | What to use it for |
+|---|---|
+| [GenBuckets](Special-Shop-Basebuilding.md#genbuckets) | Generate a downward column, a horizontal row, or a patch that fills vertical gaps. Free to take; charged on placement. Use them in your own faction's claims. |
+| Chunk Buster | Clears one claimed chunk below where you place it. Check the chunk borders and what's below you before placing it. |
+| Infinite Water Bucket | Places water without running out, useful when you need several water sources. |
+| Builder Wand | Builds a short pillar up to five blocks long. |
+| Tray Pickaxe | Clears dirt and netherrack in a 3×3×3 area. |
+| Ice Melter | Melts ice within 10 blocks. |
+| Drain Wand | Drains nearby water within 10 blocks. |
+
+For clearing sand pillars, the **Sand Wand** is under [Miscellaneous](Special-Shop-Miscellaneous.md).
