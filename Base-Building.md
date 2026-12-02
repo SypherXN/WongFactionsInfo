@@ -2,7 +2,7 @@
 
 Claim your base before building, leave room below the Overworld height limit, and plan your Nether portal outside claimed land.
 
-See [Base Building Rules](Base-Building-Rules.md) before laying out your base and defences.
+See [Base Building Rules](Base-Building-Rules.md) before laying out your base and defences, then use [Basic Base Building](Base-Building-Basics.md) to plan your walls.
 
 ## Claims and permissions
 
