@@ -5,6 +5,7 @@ A small private factions server, run for friends who want a more relaxed take on
 ## Start Here
 
 - [How to Join](How-to-Join.md) - get the IP, get whitelisted, get in
+- [Rules](Rules.md) - general, base building and raiding rules
 - [General](General.md) - teleporting, PvP and money basics
   - [Teleportation](General-Teleportation.md) - homes, spawn and warps
   - [PvP](General-PvP.md) - fighting other players

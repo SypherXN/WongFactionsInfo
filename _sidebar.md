@@ -1,6 +1,12 @@
 - [Home](Home.md)
 - [How to Join](How-to-Join.md)
 
+**Rules**
+
+- [General Rules](Rules.md)
+- [Base Building Rules](Base-Building-Rules.md)
+- [Raiding Rules](Raiding-Rules.md)
+
 **General**
 
 - [Overview](General.md)
@@ -31,14 +37,12 @@
 **Base Building**
 
 - [Overview](Base-Building.md)
-- [Rules](Base-Building-Rules.md)
 - [Basic Base Building](Base-Building-Basics.md)
 - [Defending Your Base](Factions-Defending.md)
 
 **Raiding**
 
 - [Overview](Raiding.md)
-- [Rules](Raiding-Rules.md)
 - [Cannons](Raiding-Cannons.md)
 - [Creeper Eggs](Raiding-Creeper-Eggs.md)
 - [Sand Stacking](Raiding-Sand-Stacking.md)
