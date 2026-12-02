@@ -2,7 +2,7 @@
 
 The server modpack is optional. It is a Fabric pack for **Minecraft 26.2**. To install it, see [How to Join](How-to-Join.md). It's shared as a Modrinth `.mrpack` file. Give it at least 4 GB of RAM.
 
-The next pack export is planned to include 45 client mods. Ping Display, Vanilla Keybind Manager, Cubes Without Borders, and More Chat History may be missing from earlier exports.
+The next pack export is planned to include 44 client mods. Ping Display, Vanilla Keybind Manager, Cubes Without Borders, and More Chat History may be missing from earlier exports.
 
 All of these mods are allowed on the server, including the Litematica Printer.
 
@@ -29,7 +29,6 @@ All of these mods are allowed on the server, including the Litematica Printer.
 |---|---|
 | Litematica | Shows schematics in the world as a ghost to build from |
 | Litematica Printer | Places blocks from a schematic for you. Allowed |
-| Litematic Downloader | Downloads schematic files |
 | Tweakeroo | Placement helpers, hotkeys and tool switching |
 | MiniHUD | On-screen info and overlays such as light levels and chunk borders |
 | WorldEditCUI | Draws WorldEdit selections |
