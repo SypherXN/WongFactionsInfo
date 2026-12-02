@@ -76,7 +76,7 @@
               event.stopPropagation();
               states[name] = !group.open;
             });
-            group.open = !!list.querySelector('li.active') || states[name] !== false;
+            group.open = !!list.querySelector('li.active') || states[name] === true;
             heading.replaceWith(group);
             group.append(summary, list);
           });
