@@ -38,6 +38,7 @@
 **Raiding**
 
 - [Overview](Raiding.md)
+- [Rules](Raiding-Rules.md)
 - [Cannons](Raiding-Cannons.md)
 - [Creeper Eggs](Raiding-Creeper-Eggs.md)
 - [Sand Stacking](Raiding-Sand-Stacking.md)

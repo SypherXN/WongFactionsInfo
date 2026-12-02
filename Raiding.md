@@ -2,6 +2,8 @@
 
 Raiding means breaking into another faction's base. [Claims](Factions-Land-and-Claims.md) stop outsiders from mining walls or opening protected containers by hand, but they aren't always blast-proof.
 
+Read the [Raiding Rules](Raiding-Rules.md) before building a cannon or claiming a raid site.
+
 ## How a raid works
 
 1. **Find the claim edge.** Use `/f map` and **F3+G** to see where the target's land starts. Set up where your faction is allowed to build.
