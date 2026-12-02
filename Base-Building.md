@@ -1,0 +1,25 @@
+# Base Building
+
+Claim your base before building, leave room below the Overworld height limit, and plan your Nether portal outside claimed land.
+
+## Claims and permissions
+
+**SaberFactions** protects your claimed chunks from outsiders placing or breaking blocks by hand. Press **F3+G** to see chunk borders, use `/f map` to check who owns the surrounding land, and run `/f claim` for each chunk you need. Check that walls, farms, and storage all sit inside your claims.
+
+Review `/f perm` before storing valuables or inviting builders. Building access and container access are separate permissions. See [Land & Claims](Factions-Land-and-Claims.md) for claiming commands and [Defending Your Base](Factions-Defending.md) for raid protection and faction storage.
+
+## Nether portals
+
+**PortalGuard** only allows new portals to form if the corresponding Overworld location is wilderness. Your own claims, other factions’ claims, SafeZone, and WarZone do not qualify. This also applies when Minecraft tries to generate an exit; it does not block travel through an existing portal.
+
+Check the Overworld side with `/f map` before picking a portal site. The Nether uses the same X/Z scale as the Overworld here. See [Worlds](Worlds.md#nether-scale-and-portals) for portal linking.
+
+## Overworld height limit
+
+**SkyLimitGuard** makes **Y 318** the highest layer for ordinary construction in the Overworld. At **Y 319**, water, lava, and cauldrons are exceptions to the block-placement rule.
+
+Falling blocks cannot settle in that layer, pistons cannot move blocks into or out of it, and explosions cannot break blocks there. TNT cannot prime in the top layer, and primed TNT and TNT minecarts cannot explode there. This rule does not apply in the Nether.
+
+## Ender chest storage
+
+**EnderChestGuard** blocks storing shulker boxes, dyed or undyed, in ender chests. You can still take out boxes already stored there. Empty a shulker box and store its contents separately if you need to keep them in your ender chest.

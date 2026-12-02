@@ -28,6 +28,10 @@
 
 - [Explosions and Raiding](Factions-Explosions.md)
 - [Fly](Factions-Fly.md)
+
+**Base Building**
+
+- [Overview](Base-Building.md)
 - [Defending Your Base](Factions-Defending.md)
 
 **Worlds**
