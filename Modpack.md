@@ -1,6 +1,6 @@
 # Modpack
 
-The server modpack is optional. It is a Fabric profile for **Minecraft 26.2** (Fabric loader 0.20.1) with 27 client mods. To install it, see [How to Join](How-to-Join.md). The profile is set to 4 GB of RAM.
+The server modpack is optional. It is a Fabric pack for **Minecraft 26.2** with 33 client mods. To install it, see [How to Join](How-to-Join.md). It's shared as a Modrinth `.mrpack` file. Give it at least 4 GB of RAM.
 
 All of these mods are allowed on the server, including the Litematica Printer.
 
@@ -15,6 +15,8 @@ All of these mods are allowed on the server, including the Litematica Printer.
 | ImmediatelyFast | Speeds up the game's drawing of the HUD and text |
 | BadOptimizations | General performance improvements |
 | Entity Culling | Skips drawing mobs you can't see |
+| Lithium | Optimizes game logic |
+| FerriteCore | Lower memory use |
 
 ## Building and schematics
 
@@ -23,7 +25,10 @@ All of these mods are allowed on the server, including the Litematica Printer.
 | Litematica | Shows schematics in the world as a ghost to build from |
 | Litematica Printer | Places blocks from a schematic for you. Allowed |
 | Litematic Downloader | Downloads schematic files |
-| MaLiLib | Library that Litematica needs |
+| Tweakeroo | Placement helpers, hotkeys and tool switching |
+| MiniHUD | On-screen info and overlays such as light levels and chunk borders |
+| WorldEditCUI | Draws WorldEdit selections |
+| MaLiLib | Library that Litematica, Tweakeroo and MiniHUD need |
 
 ## Maps and navigation
 
@@ -50,6 +55,7 @@ All of these mods are allowed on the server, including the Litematica Printer.
 |---|---|
 | Simple Voice Chat | Proximity voice chat. See [Simple Voice Chat](Chat-Simple-Voice-Chat.md) |
 | Simple World Downloader | Saves a copy of the world you're in |
+| Replay Mod | Records gameplay so you can watch it back, for example cannon shots |
 
 ## Libraries
 

@@ -6,12 +6,12 @@ Message Wong for the server IP and ask him to add you to the whitelist. Tell him
 
 **2. (Optional) Use the modpack**
 
-If you'd rather play with the server's modpack, ask Wong for the modpack **zip** as well.
+If you'd rather play with the server's [modpack](Modpack.md), ask Wong for the modpack file. It ends in `.mrpack`.
 
-1. Install [CurseForge](https://www.curseforge.com/download/app) if you don't have it.
-2. Open CurseForge → **Minecraft** → **Create Custom Profile**.
-3. Click **Import** (or drag the zip onto the CurseForge window) and select the zip Wong sent you.
-4. Wait for it to unpack the mods, then launch that profile.
+1. Install the [Modrinth App](https://modrinth.com/app) if you don't have it.
+2. Open the Modrinth App and click the **+** button in the sidebar, then choose **Create instance**.
+3. Choose **Import from file**, or drag the `.mrpack` file onto the Modrinth App window, and select the file Wong sent you.
+4. Wait for it to download the mods, then click **Play** on the new instance.
 
 **3. Add the server**
 

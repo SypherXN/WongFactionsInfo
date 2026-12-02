@@ -1,6 +1,6 @@
 # Simple Voice Chat
 
-Simple Voice Chat is optional and comes with the server modpack. Follow [How to Join](How-to-Join.md) to import the pack into CurseForge and launch that profile. You can play without the mod, but you need it to speak or hear other players.
+Simple Voice Chat is optional and comes with the server modpack. Follow [How to Join](How-to-Join.md) to import the pack into the Modrinth App and launch that instance. You can play without the mod, but you need it to speak or hear other players.
 
 ## Set up your mic
 
@@ -23,4 +23,4 @@ To talk over longer distances, open **V → Group** and create or join a group. 
 | **H** | Hide or show voice chat icons. |
 | **V → Adjust Volumes** | Turn individual players up or down without changing everyone else's volume. |
 
-If **V** doesn't open the menu, check that you launched the modpack profile and that another action isn't using the same key. If the menu opens but nobody can hear you, check your mic selection, mute status, and the voice chat connection icon.
+If **V** doesn't open the menu, check that you launched the modpack instance and that another action isn't using the same key. If the menu opens but nobody can hear you, check your mic selection, mute status, and the voice chat connection icon.
