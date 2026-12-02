@@ -13,3 +13,19 @@ Start with the [Base Building Rules](Base-Building-Rules.md) so your main base a
 - **Don't rely on lava regen walls.** TNT can destroy lava on this server, so it won't reliably stay in place to regenerate the wall.
 
 These are starting points. Try other designs within the rules, and [walk your walls](Factions-Defending.md#check-your-walls-and-claims) after changing the build to check for gaps.
+
+## Tools for the build
+
+Open `/specialshop` → [Basebuilding](Special-Shop-Basebuilding.md) for these tools:
+
+| Tool | What it does |
+|---|---|
+| Chunk Buster | Clears blocks below its placement in one claimed chunk. Use it to clear your build site down to bedrock before placing walls. |
+| [GenBuckets](Special-Shop-Basebuilding.md#genbuckets) | Generate vertical columns, horizontal rows, or patches that fill vertical gaps. Use vertical buckets for walls. They're free to take; you pay when you place them. |
+| Infinite Water Bucket | Places water without running out. Use it to add water sources along the tops of walls. |
+| Builder Wand | Places a short pillar up to five blocks long. Handy for small sections you don't want to fill with a GenBucket. |
+| Tray Pickaxe | Clears nearby dirt and netherrack in a 3×3×3 area. Useful for smaller cleanup jobs. |
+| Ice Melter | Melts ice within 10 blocks. |
+| Drain Wand | Removes water within 10 blocks. Useful for cleaning up misplaced water before rewatering a wall. |
+
+The **Sand Wand** breaks a pillar of sand. Find it under `/specialshop` → [Miscellaneous](Special-Shop-Miscellaneous.md).
