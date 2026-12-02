@@ -12,7 +12,7 @@ Where TNT goes off is the difference between a base that holds and a base that d
 
 Two consequences worth internalising:
 
-- **Claims are not TNT-proof while you're online.** Being in your base is what lets someone blow a hole in it. The offline rule is the one that protects you, so a faction that logs off entirely can't be bombed.
+- **Claims are not TNT-proof while a faction member is online.** They don't have to be at the base. If nobody in the faction is online, TNT is blocked in its claims. [Creeper blasts](Raiding-Creeper-Eggs.md) follow a separate rule.
 - **You cannot test cannons in the warzone.** TNT is disabled there, and in the safezone.
 
 ## Waterlogging
@@ -32,5 +32,5 @@ Water itself can't be used to break redstone: repeaters, comparators, redstone t
 ## Cannoning checklist
 
 1. Test in wilderness or in a claim with its owner online — anywhere else, nothing will go off.
-2. Claims hold 1,000 chunks max and power caps at 1,000, so a target's border is never far from cover.
-3. A faction with nobody online can't be damaged, so time your raid for when they're active.
+2. Use `/f map` and **F3+G** to check the claim border before you set up.
+3. For shot testing and loading dispensers, see [Cannons](Raiding-Cannons.md).

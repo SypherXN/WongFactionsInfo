@@ -12,6 +12,11 @@ A small private factions server, run for friends who want a more relaxed take on
 - [Utility](Utility.md) - handy everyday commands
 - [Factions](Factions.md) - what a faction is, land, power, ranks, leaderboards
 - [Base Building](Base-Building.md) - building and protecting your base
+- [Raiding](Raiding.md) - an overview of raiding
+  - [Cannons](Raiding-Cannons.md)
+  - [Creeper Eggs](Raiding-Creeper-Eggs.md)
+  - [Sand Stacking](Raiding-Sand-Stacking.md)
+  - [Explosions](Factions-Explosions.md)
 - [Worlds](Worlds.md) - world borders, the Nether, portals, and spawn
 - [Chat](Chat.md) - text chat and voice chat
 - [Events](Events.md)

@@ -26,7 +26,6 @@
 
 **Mechanics**
 
-- [Explosions and Raiding](Factions-Explosions.md)
 - [Fly](Factions-Fly.md)
 
 **Base Building**
@@ -35,6 +34,14 @@
 - [Rules](Base-Building-Rules.md)
 - [Basic Base Building](Base-Building-Basics.md)
 - [Defending Your Base](Factions-Defending.md)
+
+**Raiding**
+
+- [Overview](Raiding.md)
+- [Cannons](Raiding-Cannons.md)
+- [Creeper Eggs](Raiding-Creeper-Eggs.md)
+- [Sand Stacking](Raiding-Sand-Stacking.md)
+- [Explosions](Factions-Explosions.md)
 
 **Worlds**
 
