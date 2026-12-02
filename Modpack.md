@@ -1,6 +1,6 @@
 # Modpack
 
-The server modpack is optional. It is a Fabric pack for **Minecraft 26.2** with 39 client mods. To install it, see [How to Join](How-to-Join.md). It's shared as a Modrinth `.mrpack` file. Give it at least 4 GB of RAM.
+The server modpack is optional. It is a Fabric pack for **Minecraft 26.2** with 41 client mods. To install it, see [How to Join](How-to-Join.md). It's shared as a Modrinth `.mrpack` file. Give it at least 4 GB of RAM.
 
 All of these mods are allowed on the server, including the Litematica Printer.
 
@@ -62,7 +62,8 @@ All of these mods are allowed on the server, including the Litematica Printer.
 | Simple World Downloader | Saves a copy of the world you're in |
 | Replay Mod | Records gameplay so you can watch it back, for example cannon shots |
 | Sound Physics Remastered | Realistic sound occlusion and reverb |
+| Subtle Effects | Cosmetic particle and ambiance effects (toggleable) |
 
 ## Libraries
 
-Fabric API, Cloth Config, Balm, Searchables and SuperMartijn642's Config Lib. These only exist so other mods work.
+Fabric API, Cloth Config, Balm, Searchables, SuperMartijn642's Config Lib and Fzzy Config. These only exist so other mods work.
