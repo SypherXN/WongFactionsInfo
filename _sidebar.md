@@ -11,25 +11,18 @@
 **Server Basics**
 
 - [Overview](General.md)
+- [Worlds](Worlds.md)
 - [Teleportation](General-Teleportation.md)
-- [PvP](General-PvP.md)
-- [Economy](General-Economy.md)
-
-**Utility & Fly**
-
 - [Utility Commands](Utility.md)
-- [Fly & Stealth](Factions-Fly.md)
-
-**Worlds**
-
-- [Overview](Worlds.md)
+- [Economy](General-Economy.md)
+- [PvP](General-PvP.md)
 
 **Chat**
 
 - [Overview](Chat.md)
+- [Simple Voice Chat](Chat-Simple-Voice-Chat.md)
 - [InteractiveChat](Chat-InteractiveChat.md)
 - [LPC](Chat-LPC.md)
-- [Simple Voice Chat](Chat-Simple-Voice-Chat.md)
 
 **Factions**
 
@@ -37,25 +30,18 @@
 - [Commands](Factions-Commands.md)
 - [Land and Claims](Factions-Land-and-Claims.md)
 - [Power](Factions-Power.md)
+- [Fly & Stealth](Factions-Fly.md)
 - [Ranks and Upgrades](Factions-Ranks-and-Upgrades.md)
 - [Money and Bank](Factions-Money.md)
-- [TNT Bank](Factions-TNT-Bank.md)
 - [Relations](Factions-Relations.md)
 - [Faction Top](Factions-Faction-Top.md)
+- [TNT Bank](Factions-TNT-Bank.md)
 
 **Base Building**
 
 - [Overview](Base-Building.md)
 - [Basic Base Building](Base-Building-Basics.md)
 - [Defending Your Base](Factions-Defending.md)
-
-**Raiding**
-
-- [Overview](Raiding.md)
-- [Cannons](Raiding-Cannons.md)
-- [Creeper Eggs](Raiding-Creeper-Eggs.md)
-- [Sand Stacking](Raiding-Sand-Stacking.md)
-- [Explosions](Factions-Explosions.md)
 
 **Making Money**
 
@@ -112,6 +98,14 @@
 - [Salvage](mcMMO-Salvage.md)
 - [Smelting](mcMMO-Smelting.md)
 - [Alchemy](mcMMO-Alchemy.md)
+
+**Raiding**
+
+- [Overview](Raiding.md)
+- [Cannons](Raiding-Cannons.md)
+- [Creeper Eggs](Raiding-Creeper-Eggs.md)
+- [Sand Stacking](Raiding-Sand-Stacking.md)
+- [Explosions](Factions-Explosions.md)
 
 **Events**
 
