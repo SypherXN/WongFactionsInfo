@@ -2,7 +2,7 @@
 
 The server modpack is optional. It is a Fabric pack for **Minecraft 26.2**. To install it, see [How to Join](How-to-Join.md). It's shared as a Modrinth `.mrpack` file. Give it at least 4 GB of RAM.
 
-The next pack export is planned to include 44 client mods. Ping Display, Vanilla Keybind Manager, Cubes Without Borders, and More Chat History may be missing from earlier exports.
+[Download Wong Factions 1.0.0 (.mrpack)](https://sypherxn.github.io/WongFactionsInfo/downloads/wong-factions-1.0.0.mrpack) · 47 mods, including libraries.
 
 All of these mods are allowed on the server, including the Litematica Printer.
 
@@ -66,9 +66,10 @@ All of these mods are allowed on the server, including the Litematica Printer.
 | Simple Voice Chat | Proximity voice chat. See [Simple Voice Chat](Chat-Simple-Voice-Chat.md) |
 | Simple World Downloader | Saves a copy of the world you're in |
 | Replay Mod | Records gameplay so you can watch it back, for example cannon shots |
+| Replay Voice Chat | Includes Simple Voice Chat audio in Replay Mod recordings |
 | Sound Physics Remastered | Realistic sound occlusion and reverb |
 | Subtle Effects | Cosmetic particle and ambiance effects (toggleable) |
 
 ## Libraries
 
-Fabric API, Cloth Config, Balm, Searchables, SuperMartijn642's Config Lib and Fzzy Config. These only exist so other mods work.
+Fabric API, Cloth Config, Balm, Searchables, SuperMartijn642's Config Lib, Fzzy Config, Placeholder API and Fabric Language Kotlin. These only exist so other mods work.
