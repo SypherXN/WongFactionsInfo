@@ -8,16 +8,28 @@
 - [Base Building Rules](Base-Building-Rules.md)
 - [Raiding Rules](Raiding-Rules.md)
 
-**General**
+**Server Basics**
 
 - [Overview](General.md)
 - [Teleportation](General-Teleportation.md)
 - [PvP](General-PvP.md)
 - [Economy](General-Economy.md)
 
-**Utility**
+**Utility & Fly**
 
-- [Utility](Utility.md)
+- [Utility Commands](Utility.md)
+- [Fly & Stealth](Factions-Fly.md)
+
+**Worlds**
+
+- [Overview](Worlds.md)
+
+**Chat**
+
+- [Overview](Chat.md)
+- [InteractiveChat](Chat-InteractiveChat.md)
+- [LPC](Chat-LPC.md)
+- [Simple Voice Chat](Chat-Simple-Voice-Chat.md)
 
 **Factions**
 
@@ -30,10 +42,6 @@
 - [TNT Bank](Factions-TNT-Bank.md)
 - [Relations](Factions-Relations.md)
 - [Faction Top](Factions-Faction-Top.md)
-
-**Mechanics**
-
-- [Fly](Factions-Fly.md)
 
 **Base Building**
 
@@ -49,24 +57,6 @@
 - [Sand Stacking](Raiding-Sand-Stacking.md)
 - [Explosions](Factions-Explosions.md)
 
-**Worlds**
-
-- [Overview](Worlds.md)
-
-**Chat**
-
-- [Overview](Chat.md)
-- [InteractiveChat](Chat-InteractiveChat.md)
-- [LPC](Chat-LPC.md)
-- [Simple Voice Chat](Chat-Simple-Voice-Chat.md)
-
-**Events**
-
-- [Overview](Events.md)
-- [KOTH](Events-KOTH.md)
-- [Bosses](Events-Bosses.md)
-- [Envoys](Events-Envoys.md)
-
 **Making Money**
 
 - [Overview](Making-Money.md)
@@ -78,7 +68,29 @@
 - [Notes, Bottles & Credits](Making-Money-Withdraw.md)
 - [Additional Tools](Making-Money-Additional-Tools.md)
 
-**mcMMO**
+**Special Shop**
+
+- [Overview](Special-Shop.md)
+- [Base Building](Special-Shop-Basebuilding.md)
+- [Farming](Special-Shop-Farming.md)
+- [Spawners](Special-Shop-Spawners.md)
+- [Enchanting](Special-Shop-Enchanting.md)
+- [Miscellaneous](Special-Shop-Miscellaneous.md)
+- [Crate Keys](Special-Shop-Crate-Keys.md)
+
+**Gear**
+
+- [Overview](Gear.md)
+- [Crazy Enchantments](Gear-Crazy-Enchantments.md)
+- [Simple Enchantments](Gear-Enchantments-Simple.md)
+- [Unique Enchantments](Gear-Enchantments-Unique.md)
+- [Elite Enchantments](Gear-Enchantments-Elite.md)
+- [Ultimate Enchantments](Gear-Enchantments-Ultimate.md)
+- [Legendary Enchantments](Gear-Enchantments-Legendary.md)
+- [Overcap Scrolls](Gear-Overcap-Scrolls.md)
+- [Gear Sets](Gear-Sets.md)
+
+**mcMMO Skills**
 
 - [Overview](mcMMO.md)
 - [Mining](mcMMO-Mining.md)
@@ -101,27 +113,12 @@
 - [Smelting](mcMMO-Smelting.md)
 - [Alchemy](mcMMO-Alchemy.md)
 
-**Gear**
+**Events**
 
-- [Overview](Gear.md)
-- [Crazy Enchantments](Gear-Crazy-Enchantments.md)
-- [Simple Enchantments](Gear-Enchantments-Simple.md)
-- [Unique Enchantments](Gear-Enchantments-Unique.md)
-- [Elite Enchantments](Gear-Enchantments-Elite.md)
-- [Ultimate Enchantments](Gear-Enchantments-Ultimate.md)
-- [Legendary Enchantments](Gear-Enchantments-Legendary.md)
-- [Overcap Scrolls](Gear-Overcap-Scrolls.md)
-- [Gear Sets](Gear-Sets.md)
-
-**Special Shop**
-
-- [Overview](Special-Shop.md)
-- [Basebuilding](Special-Shop-Basebuilding.md)
-- [Farming](Special-Shop-Farming.md)
-- [Spawners](Special-Shop-Spawners.md)
-- [Enchanting](Special-Shop-Enchanting.md)
-- [Miscellaneous](Special-Shop-Miscellaneous.md)
-- [Crate Keys](Special-Shop-Crate-Keys.md)
+- [Overview](Events.md)
+- [KOTH](Events-KOTH.md)
+- [Bosses](Events-Bosses.md)
+- [Envoys](Events-Envoys.md)
 
 **Gambling**
 
