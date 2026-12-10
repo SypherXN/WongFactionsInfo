@@ -19,7 +19,7 @@ Scrolls exist for 30 enchantments covering armour, weapons, tools and bows. In p
 | Enchantment | Vanilla max | Scroll cap |
 |---|---|---|
 | Sharpness | V | VII |
-| Smite | V | VII |
+| Thorns | III | V |
 | Power | V | VII |
 | Protection | IV | VI |
 | Efficiency | V | VII |
