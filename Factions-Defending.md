@@ -30,10 +30,10 @@ Two rules do most of the work while you're logged off:
 
 The flip side: while you *are* online, your base is fair game for TNT.
 
-## The territory panel
+## Crossing a border
 
-Walk into another faction's land and a panel appears for **7 seconds** showing that faction's power, claimed chunks, member count, online count, leader, whether it's open, whether it's **raidable**, and how many warps it has.
+Walking into another faction's land shows a title with its tag and description. The automatic territory info board that would list its power, chunks, members, online count, leader, open status, raidable status and warps is switched off on this server, and the scoreboard it draws on is off by default anyway — `/f sb` turns that board on for your own stats.
 
-`raidable` is the one to read before you commit — it tells you whether the faction can currently be claimed over.
+For another faction's numbers, use `/f show <tag>`.
 
 See [Fly & Stealth](Factions-Fly.md) for how to move around your own land, and [Relations](Factions-Relations.md) for who is allowed in.

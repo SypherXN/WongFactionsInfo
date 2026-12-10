@@ -19,7 +19,7 @@ Two consequences worth internalising:
 
 The TNT-through-waterlogging exploit is **not** blocked on this server, so a waterlogged TNT setup behaves like normal TNT.
 
-Water itself can't be used to break redstone: repeaters, comparators, redstone torches and redstone dust are all protected from water destruction inside claims.
+Water itself can't be used to break redstone: once a faction has bought the **Unbreakable Redstone** upgrade, its repeaters, comparators, redstone torches and redstone dust survive water inside that faction's claims.
 
 ## Which drops survive explosions?
 
