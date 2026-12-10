@@ -14,13 +14,13 @@ Right-click an Envoy Flare inside the warzone to start a server-wide drop. Flare
 
 These are **possible prizes**, not a bundle you receive from every crate. `k` means thousand and `M` means million. XP and mcMMO credits are separate rewards.
 
-| Tier | Cash notes | XP notes | mcMMO credits | Crate key |
-|---|---|---|---|---|
-| Common | $50k, $60k, $70k, $85k, $100k | 25k, 35k, 50k | 10, 15, 20 | Unique |
-| Unique | $100k, $130k, $160k, $200k, $250k | 50k, 75k, 125k | 20, 30, 40 | Elite |
-| Elite | $250k, $300k, $350k, $400k, $450k, $500k | 125k, 175k, 250k | 40, 60, 85 | Ultimate |
-| Ultimate | $500k, $600k, $700k, $750k, $800k, $850k, $950k, $1M | 250k, 350k, 500k | 85, 120, 170 | Legendary |
-| Legendary | $1M, $1.2M, $1.4M, $1.7M, $1.8M, $1.9M, $2M | 500k, 750k, 1M | 170, 210, 250 | Legendary |
+| Tier | Block to claim | Cash notes | XP notes | mcMMO credits | Crate key |
+|---|---|---|---|---|---|
+| Common | Chest | $50k, $60k, $70k, $85k, $100k | 25k, 35k, 50k | 10, 15, 20 | Unique |
+| Unique | Trapped Chest | $100k, $130k, $160k, $200k, $250k | 50k, 75k, 125k | 20, 30, 40 | Elite |
+| Elite | Barrel | $250k, $300k, $350k, $400k, $450k, $500k | 125k, 175k, 250k | 40, 60, 85 | Ultimate |
+| Ultimate | Ender Chest | $500k, $600k, $700k, $750k, $800k, $850k, $950k, $1M | 250k, 350k, 500k | 85, 120, 170 | Legendary |
+| Legendary | Shulker Box | $1M, $1.2M, $1.4M, $1.7M, $1.8M, $1.9M, $2M | 500k, 750k, 1M | 170, 210, 250 | Legendary |
 
 ### Common
 
