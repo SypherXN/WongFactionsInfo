@@ -14,7 +14,7 @@
 | Mob or fall damage | Does **not** disable flight |
 | After losing flight | 10 seconds of no fall damage, so a mid-air cut-out isn't a death sentence |
 | Cooldown | 10 seconds of combat before flight re-enables |
-| Ender pearls | You can't throw one while flying |
+| Ender pearls | Allowed while flying (the plugin has that block turned off) |
 
 So the practical answer to "why did my flight stop" is almost always one of: you crossed into someone else's land, an enemy came within range, or someone hit you.
 
@@ -26,6 +26,6 @@ Be aware that this server disables flight whenever an enemy is nearby, which the
 
 ## Interaction with combat
 
-Flight is a convenience, not an escape. Because player damage cuts it and the re-enable is on a 10-second timer, running from a fight in the air doesn't work — and you can't pearl away while flying.
+Flight is a convenience, not an escape. Because player damage cuts it and the re-enable is on a 10-second timer, running from a fight in the air doesn't work — though you can still pearl away.
 
 Related: [Explosions & TNT](Factions-Explosions.md) for what can reach you in a claim, and [Land & Claims](Factions-Land-and-Claims.md) for who owns the ground under you.

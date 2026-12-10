@@ -48,7 +48,8 @@ Neutrals can fight each other on this server, so "neutral" is not a peace agreem
 
 Walking into an enemy's land is hostile territory in a literal sense:
 
-- you cannot build, break or use anything there
+- you cannot build or break anything there, but you can still open containers — chests, barrels, hoppers, furnaces
+- allies can also use doors, buttons and levers (enemies, truces and neutrals cannot)
 - teleport commands are refused — `/homes`, `/sethome`, `/tpaccept` and similar are blocked
 
 Outside your own faction's claims, an enemy within **32 blocks** can block `/f home`. This proximity check does not apply to `/f sethome`.

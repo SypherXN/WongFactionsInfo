@@ -30,7 +30,7 @@ Co-leaders can also disband a faction - only the leader can hand it over.
 
 The rank table above is only the starting point. A leader can change what any rank is allowed to do, and what allies, truces, neutrals and enemies are allowed to do in your land, using `/f perm`.
 
-There are 27 switches per relation. They cover:
+There is a set of switches per relation. They cover:
 
 - **Building and breaking** — placing and destroying blocks, and whether trying damages the player (`painbuild`)
 - **Interacting** — doors, trapdoors, buttons, levers, containers (chests, barrels, hoppers, furnaces), picking items up off the ground, `frostwalk`
