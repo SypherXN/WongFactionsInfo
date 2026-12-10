@@ -7,7 +7,7 @@ The server shop (`/shop`) is where most money-making methods turn items into cas
 | Command | What it does |
 |---|---|
 | `/shop` | Open the shop menu |
-| `/sellall` | Sell everything in your inventory that the shop buys |
+| `/sellall inventory` | Sell everything in your inventory that the shop buys (plain `/sellall` only prints usage) |
 | `/sellall hand` | Sell only the item in your hand |
 | `/sellall <item>` | Sell all of one item type |
 | `/sellgui` | Open a box, drop items in, and close it to sell them |

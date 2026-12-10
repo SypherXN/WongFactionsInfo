@@ -4,7 +4,7 @@ Ways to earn money on the server. Money is shared across everything: what you ea
 
 | Page | What it covers |
 |---|---|
-| [Shop](Making-Money-Shop.md) | Selling items to the server with `/shop`, `/sellall` and `/sellgui` |
+| [Shop](Making-Money-Shop.md) | Selling items to the server with `/shop`, `/sellall inventory` and `/sellgui` |
 | [Spawners](Making-Money-Spawners.md) | Stacked spawners and the mob drops they produce |
 | [Farms](Making-Money-Farms.md) | Crop and mob farms you can sell from |
 | [Mining](Making-Money-Mining.md) | Ores and ingots to sell |

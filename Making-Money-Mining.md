@@ -8,7 +8,7 @@ Coal, copper, iron, gold, redstone, lapis, diamonds, emeralds, quartz, ancient d
 
 ## How to cash out
 
-Mine, then run `/sellall`. Ingots can be sold too, so smelt first if the ingot price is better than the raw ore price. Check both in `/shop`.
+Mine, then run `/sellall inventory`. Ingots can be sold too, so smelt first if the ingot price is better than the raw ore price. Check both in `/shop`.
 
 ## Tips
 

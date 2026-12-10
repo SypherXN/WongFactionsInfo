@@ -14,7 +14,7 @@ Money is shared across everything: your balance, `/shop`, the Auction House and 
 
 See [Making Money](Making-Money.md) for the full guide:
 
-- [Shop](Making-Money-Shop.md): sell what you gather with `/sellall`
+- [Shop](Making-Money-Shop.md): sell what you gather with `/sellall inventory`
 - [Spawners](Making-Money-Spawners.md), [Farms](Making-Money-Farms.md) and [Mining](Making-Money-Mining.md)
 - [Auction House](Making-Money-Auction-House.md): sell to other players
 - [Notes, Bottles & Credits](Making-Money-Withdraw.md): turn money into tradable notes
