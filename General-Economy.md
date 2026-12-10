@@ -6,7 +6,7 @@ Money is shared across everything: your balance, `/shop`, the Auction House and 
 
 | Command | What it does |
 |---|---|
-| `/bal [player]` | Show your balance, or another player's |
+| `/bal` | Show your own balance |
 | `/pay <player> <amount>` | Send money to a player |
 | `/baltop` | The richest players |
 

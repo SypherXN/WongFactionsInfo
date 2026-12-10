@@ -4,19 +4,18 @@ Crazy Enchantments adds **160 custom enchantments** on top of vanilla enchanting
 
 ## Tiers
 
-| Tier | Enchantments | Book price (XP points) | Book success | Book destroy | Book level |
-|---|---|---|---|---|---|
-| [Simple (Common)](Gear-Enchantments-Simple.md) | 18 | 1,500 | 40-90% | 0-10% | I-II |
-| [Unique](Gear-Enchantments-Unique.md) | 28 | 5,000 | 35-70% | 10-25% | II-III |
-| [Elite](Gear-Enchantments-Elite.md) | 42 | 25,000 | 25-50% | 15-35% | III-V |
-| [Ultimate](Gear-Enchantments-Ultimate.md) | 38 | 70,000 | 1-20% | 15-90% | I-VIII |
-| [Legendary](Gear-Enchantments-Legendary.md) | 34 | 100,000 | 1-15% | 20-95% | I-X |
+| Tier | Enchantments | Book success | Book destroy | Book level |
+|---|---|---|---|---|
+| [Simple (Common)](Gear-Enchantments-Simple.md) | 18 | 40-90% | 0-10% | I-II |
+| [Unique](Gear-Enchantments-Unique.md) | 28 | 35-70% | 10-25% | II-III |
+| [Elite](Gear-Enchantments-Elite.md) | 42 | 25-50% | 15-35% | III-V |
+| [Ultimate](Gear-Enchantments-Ultimate.md) | 38 | 1-20% | 15-90% | I-VIII |
+| [Legendary](Gear-Enchantments-Legendary.md) | 34 | 1-15% | 20-95% | I-X |
 
 Every book is rolled when it is made: a **success** rate, a **destroy** rate and the level it will apply. Higher tiers are worth more but the rolls get harsher - a Legendary book can fail 80% of the time, and if it does there is up to a 95% chance your item is destroyed instead of just losing the book. Check both numbers with right-click before you use it.
 
 ## Getting books
 
-- **`/ce` shop** - buy a book of any enchantment outright, paid in XP points (your total experience, not your levels).
 - **Crates and envoys** - Lost books drop from both. A lost book cleans off when you right-click it and turns into a real book of its tier.
 - **Blacksmith** - two books of the same enchantment and level can be fused into a higher level.
 
@@ -48,13 +47,10 @@ Scrolls and dusts come from crates and envoys, and the Black and White Scrolls c
 
 | Command | What it does |
 |---|---|
-| `/ce` | Opens the Crazy Enchanter shop |
 | `/ce help` | Shows the command list |
 | `/ce tinker` | Opens the Tinkerer, which recycles enchanted items and books into XP bottles |
 | `/ce blacksmith` | Opens the Blacksmith, where books and items are combined |
 | `/ce limit` | Shows the enchantment limit for the item in your hand |
-| `/ce info` | Opens the menu to browse custom enchantments |
-| `/ce info <enchantment>` | Looks up a specific custom enchantment by name |
 
 ### Blacksmith
 
