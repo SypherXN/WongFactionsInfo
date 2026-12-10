@@ -47,14 +47,14 @@ These are **possible prizes**, not a bundle you receive from every crate. `k` me
 
 - **Spawners:** Guardian, Breeze.
 - **Tools:** 8 Chunk Busters, Storage Unit, Auto Crafter, Chunk Collector.
-- **Enchanting:** 4 or 6 Mystery Dust, 2–3 Black Scrolls, 1 White Scroll, Lost Ultimate Book, or 1 Overcap Scroll.
+- **Enchanting:** 4 or 6 Mystery Dust, 2–3 Black Scrolls, 1 White Scroll, 2 Lost Ultimate Books, or 1 Overcap Scroll.
 - **Gear:** Ultimate-enchanted Diamond Chestplate, Sword, Pickaxe or Axe; Bow; custom armor-set pieces.
 
 ### Legendary
 
 - **Spawners:** Iron Golem, Blaze, Wither Skeleton.
 - **Tools:** 20 Chunk Busters, Sell Chest, Storage Unit, Auto Crafter.
-- **Enchanting:** 20 Mystery Dust, 4–5 Black Scrolls, 1–2 White Scrolls, Lost Legendary Book, or 2 Overcap Scrolls of the same type.
+- **Enchanting:** 20 Mystery Dust, 4–5 Black Scrolls, 1–2 White Scrolls, 8 Lost Legendary Books, or 2 Overcap Scrolls of the same type.
 - **Gear:** Legendary-enchanted Netherite Chestplate, Sword, Pickaxe or Axe; Bow; custom armor-set pieces.
 
 Ultimate and Legendary can each reward individual helmet, chestplate, leggings, or boots pieces from **Yeti, Phantom, Traveller, Grinder, Ranger, and Yijki**. Their Overcap Scroll pool covers **Efficiency, Fortune, Unbreaking, Sharpness, Looting, Power, Protection, and Thorns**.
