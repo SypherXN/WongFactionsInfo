@@ -8,7 +8,7 @@ Every arrow that damages a mob or player gives Archery XP. A fully drawn bow is 
 
 ## Levels and XP
 
-Levels run **1 to 1000** in Retro mode, and the XP curve is the same for every skill - it is on the [mcMMO page](mcMMO.md#the-level-curve).
+This skill has no configured level cap in Retro mode, and the XP curve is the same for every skill - it is on the [mcMMO page](mcMMO.md#the-level-curve).
 
 ## Breakpoints
 

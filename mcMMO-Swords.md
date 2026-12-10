@@ -8,7 +8,7 @@ Hit mobs or players with a sword to earn Swords XP. Swords is enabled for both P
 
 ## Levels and XP
 
-Levels run **1 to 1000** in Retro mode, and the XP curve is the same for every skill - it is on the [mcMMO page](mcMMO.md#the-level-curve).
+This skill has no configured level cap in Retro mode, and the XP curve is the same for every skill - it is on the [mcMMO page](mcMMO.md#the-level-curve).
 
 ## Breakpoints
 
@@ -53,7 +53,7 @@ Unlocks at 200. When you are hit, you have a chance to deal back half the damage
 | 500 | 15% |
 | 1000 | **30%** |
 
-The maximum is reached at 1000, the level cap.
+The maximum is reached at 1000.
 
 ## Serrated Strikes
 

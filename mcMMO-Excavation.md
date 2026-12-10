@@ -8,7 +8,7 @@ Every soft block you dig with a shovel gives Excavation XP. Different blocks are
 
 ## Levels and XP
 
-Levels run **1 to 1000** in Retro mode, and the XP curve is the same for every skill - it is on the [mcMMO page](mcMMO.md#the-level-curve).
+This skill has no configured level cap in Retro mode, and the XP curve is the same for every skill - it is on the [mcMMO page](mcMMO.md#the-level-curve).
 
 ## Breakpoints
 
@@ -38,7 +38,7 @@ Right-click while holding a shovel to ready it, then dig to trigger it.
 
 ## Archaeology
 
-Archaeology is the treasure side of Excavation. It starts at level 1 and ranks up eight times, at 250, 350, 500, 650, 750, 850 and **1000**. Rank 8 is the maximum level.
+Archaeology is the treasure side of Excavation. Rank 1 starts at level 1, and later ranks unlock at 250, 350, 500, 650, 750, 850 and **1000**. Rank 8 is the highest rank.
 
 
 ## Commands

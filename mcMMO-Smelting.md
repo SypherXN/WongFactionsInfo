@@ -1,10 +1,10 @@
 # Smelting
 
-Smelting levels from the furnace. Every item you smelt pays XP, and the levels make your fuel burn longer, sometimes double the result and multiply the vanilla XP you get for smelting.
+Smelting is a child skill of [Mining](mcMMO-Mining.md) and [Repair](mcMMO-Repair.md). Its level is their average, rounded down. The skill makes fuel burn longer, sometimes doubles the result, and boosts vanilla furnace XP.
 
 ## How you level it
 
-Each item you take out of a furnace pays XP by what it is. Plain ores are worth least and the deepslate versions pay more:
+When an eligible furnace smelts one of the inputs below, mcMMO splits the base XP between Mining and Repair rather than awarding separate Smelting XP. This happens when the item smelts, not when you take it out.
 
 | Smelted | XP |
 |---|---|
@@ -15,7 +15,7 @@ Each item you take out of a furnace pays XP by what it is. Plain ores are worth 
 | Iron ore, raw iron, nether quartz ore | 25 |
 | Deepslate copper ore | 25 |
 | Deepslate redstone ore | 30 |
-| Gold ore, nether gold ore | 35 |
+| Gold ore, raw gold, nether gold ore | 35 |
 | Deepslate iron ore, lapis ore | 40 |
 | Deepslate gold ore | 50 |
 | Deepslate lapis ore | 60 |
@@ -24,10 +24,6 @@ Each item you take out of a furnace pays XP by what it is. Plain ores are worth 
 | Deepslate emerald ore | 110 |
 | Deepslate diamond ore | 140 |
 | Ancient debris | 200 |
-
-## Levels and XP
-
-Levels run **1 to 1000** in Retro mode, and the XP curve is the same for every skill - it is on the [mcMMO page](mcMMO.md#the-level-curve).
 
 ## Breakpoints
 

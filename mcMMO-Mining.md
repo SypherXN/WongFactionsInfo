@@ -8,7 +8,7 @@ Every mining block you break gives Mining XP. Ores are worth far more than plain
 
 ## Levels and XP
 
-Levels run **1 to 1000** in Retro mode, and the XP curve is the same for every skill - it is on the [mcMMO page](mcMMO.md#the-level-curve). Reaching 1000 takes about 11,000,000 XP, and the last level alone costs 21,000.
+This skill has no configured level cap in Retro mode. See the [mcMMO XP curve](mcMMO.md#the-level-curve). Reaching 1000 takes about 11,000,000 XP; the step from 999 to 1000 costs about 21,000.
 
 ## Breakpoints
 
@@ -66,7 +66,7 @@ Bigger Bombs and Demolitions Expert unlock at 100 and add blast radius and damag
 
 ## Mother Lode
 
-Unlocks at **1000**, the maximum level. It is an extra-drops roll on top of double drops: 50% at level 10,000, which the 1000 cap brings down to **5% at 1000**.
+Unlocks at **1000** with a **5%** extra-drops roll on top of double drops.
 
 ## Commands
 

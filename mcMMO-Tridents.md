@@ -8,7 +8,7 @@ Every trident hit on a mob or player gives Tridents XP, whether you swing it or 
 
 ## Levels and XP
 
-Levels run **1 to 1000** in Retro mode, and the XP curve is the same for every skill - it is on the [mcMMO page](mcMMO.md#the-level-curve).
+This skill has no configured level cap in Retro mode, and the XP curve is the same for every skill - it is on the [mcMMO page](mcMMO.md#the-level-curve).
 
 ## Breakpoints
 

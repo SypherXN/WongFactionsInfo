@@ -8,7 +8,7 @@ Every log you chop gives Woodcutting XP. Tree Feller gives XP for each log it br
 
 ## Levels and XP
 
-Levels run **1 to 1000** in Retro mode, and the XP curve is the same for every skill - it is on the [mcMMO page](mcMMO.md#the-level-curve).
+This skill has no configured level cap in Retro mode, and the XP curve is the same for every skill - it is on the [mcMMO page](mcMMO.md#the-level-curve).
 
 ## Breakpoints
 
@@ -31,7 +31,7 @@ so 10% at level 100, 50% at 500 and **100% at 1000**, where it maxes.
 
 ## Clean Cuts
 
-Unlocks at **1000**, the maximum level. It is a chance of triple drops. The config sets 50% at level 10,000, which you cannot reach, so the real chance at 1000 is **5%**.
+Unlocks at **1000** with a **5%** chance of triple drops at that level.
 
 ## Tree Feller
 

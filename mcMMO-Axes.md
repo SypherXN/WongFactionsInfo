@@ -8,7 +8,7 @@ Hit mobs or players with an axe to earn Axes XP. Axes is enabled for both PvE an
 
 ## Levels and XP
 
-Levels run **1 to 1000** in Retro mode, and the XP curve is the same for every skill - it is on the [mcMMO page](mcMMO.md#the-level-curve).
+This skill has no configured level cap in Retro mode, and the XP curve is the same for every skill - it is on the [mcMMO page](mcMMO.md#the-level-curve).
 
 ## Breakpoints
 
@@ -48,7 +48,7 @@ A chance on each hit to multiply the damage.
 | 500 | 18.75% |
 | 1000 | **37.5%** |
 
-The maximum is reached at 1000, the level cap.
+The maximum is reached at 1000.
 
 | Target | Damage multiplier |
 |---|---|

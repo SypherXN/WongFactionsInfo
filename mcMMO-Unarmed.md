@@ -8,7 +8,7 @@ Hit mobs or players with an empty hand to earn Unarmed XP. Unarmed is enabled fo
 
 ## Levels and XP
 
-Levels run **1 to 1000** in Retro mode, and the XP curve is the same for every skill - it is on the [mcMMO page](mcMMO.md#the-level-curve).
+This skill has no configured level cap in Retro mode, and the XP curve is the same for every skill - it is on the [mcMMO page](mcMMO.md#the-level-curve).
 
 ## Breakpoints
 
@@ -38,7 +38,7 @@ Unlocks at 200. A chance to deflect an arrow that hits you.
 | 500 | 25% |
 | 1000 | **50%** |
 
-The maximum is reached at 1000, the level cap.
+The maximum is reached at 1000.
 
 ## Disarm
 
