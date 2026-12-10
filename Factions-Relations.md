@@ -50,7 +50,8 @@ Walking into an enemy's land is hostile territory in a literal sense:
 
 - you cannot build, break or use anything there
 - teleport commands are refused — `/homes`, `/sethome`, `/tpaccept` and similar are blocked
-- you cannot set or use a home while an enemy is within **32 blocks**
+
+Outside your own faction's claims, an enemy within **32 blocks** can block `/f home`. This proximity check does not apply to `/f sethome`.
 
 ## Joining and leaving a fight
 

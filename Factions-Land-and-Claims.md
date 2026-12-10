@@ -57,7 +57,7 @@ How much land a faction can hold is limited by its power, at **one chunk per poi
 
 The **home** is your base: one per faction, and it can only be set inside land you've claimed. **Warps** are extra named teleport points for things like a farm or a cannon bay. You get **5** per faction, they're free to set and use, and the Warps upgrade in `/f upgrades` raises the limit to 6, 8 or 10.
 
-Teleporting has a warmup: **15 seconds** for `/f home`, **10 seconds** for warps. A warp can have a password (`/f setwarp <name> password=<password>`). Leaders decide which ranks can set and use homes and warps with `/f perm`. You also can't use a home while an enemy is within 32 blocks. See [Relations](Factions-Relations.md) for that and for warping to an ally's warps.
+Teleporting has a warmup: **15 seconds** for `/f home`, **10 seconds** for warps. A warp can have a password (`/f setwarp <name> password=<password>`). Leaders decide which ranks can set and use homes and warps with `/f perm`. See [Relations](Factions-Relations.md) for the `/f home` enemy check and for using an ally's warps.
 
 ## Checkpoints
 
