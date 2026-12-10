@@ -23,7 +23,7 @@ Hitting another player or being hit by one tags you for **25 seconds**, shown on
 - CombatGuard keeps flight disabled, including flight from the CrazyEnchantments **Wings** enchantment
 - You can't run into a safe zone: you're pushed back
 
-Ender pearls renew your tag, and wind charges and tridents do too.
+Wind charges and tridents renew your combat tag.
 
 ## Logging out
 
@@ -33,7 +33,6 @@ If you log out while tagged you are killed and **drop your inventory, armour and
 
 | Item | Cooldown |
 |---|---|
-| Ender pearl (in combat) | 10 seconds |
 | Wind charge (in combat) | 5 seconds |
 | Golden apple | 30 seconds |
 | Enchanted golden apple | 5 minutes |
@@ -44,4 +43,4 @@ If you log out while tagged you are killed and **drop your inventory, armour and
 
 ## Explosion damage
 
-**BlastGuard** prevents end crystals, respawn anchors and exploding beds from damaging players. It does not stop those explosions from breaking blocks or change TNT and creeper damage. Normal claim and world rules still apply.
+**BlastGuard** prevents end crystals and respawn anchors from damaging players. It does not stop those explosions from breaking blocks or change beds, TNT or creeper damage. Normal claim and world rules still apply.

@@ -67,7 +67,6 @@ The **home** is your base - one per faction, and it has to be inside your own cl
 | `/f mod <player>` | Make someone a moderator. |
 | `/f owner <player>` | Hand over leadership. |
 | `/f role <player> <role>` | Set someone's role directly. |
-| `/f reserve <tag> <player>` | Reserve a faction tag for a player before they found it. |
 | `/f ban <player>` | Ban someone from your faction so they can't rejoin (leader). |
 | `/f unban <player>` | Lift a faction ban (leader). |
 | `/f banlist [faction]` | Show a faction's ban list. |

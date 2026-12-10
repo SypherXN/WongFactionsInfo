@@ -15,7 +15,7 @@ Six armour sets, four pieces each. They look like dyed leather but offer **bette
 
 - **Damage dealt** is extra damage in PvP.
 - **Damage taken** is less damage from hits.
-- **Grinder** only helps against mobs: more melee and arrow damage, twice the XP, and twice the common drops from what you kill. Spawner mobs count.
+- **Grinder** only helps against mobs: more melee and arrow damage, twice the XP, and twice the common drops from what you kill. Spawner-spawned mobs still take the +25% bonus damage, but their XP and drops are excluded from the 2× multipliers.
 - **Ranger**'s bow bonus only applies to arrows you fire from a bow - not crossbows, tridents or dispensers.
 
 ## The pieces

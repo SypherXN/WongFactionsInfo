@@ -6,7 +6,7 @@ Factions has its own bank, separate from your EssentialsX balance, and it pays f
 
 | Command | What it does |
 |---|---|
-| `/f money` | Show the faction balance (or another faction's: `/f money b <faction>`) |
+| `/f money` | Show your faction's balance |
 | `/f money deposit <amount>` | Move money from your own balance into the faction bank |
 | `/f money withdraw <amount>` | Move money from the faction bank into your own balance |
 | `/f money ff <amount> <faction> <faction>` | Transfer from one faction bank to another |
@@ -25,7 +25,7 @@ Factions has its own bank, separate from your EssentialsX balance, and it pays f
 | Claim or unclaim a chunk | Free |
 | Set the faction home | $500 |
 | Use the faction home | Free |
-| `/f upgrades` | $500k – $6M per level, see [Ranks & Upgrades](Factions-Ranks-and-Upgrades.md) |
+| `/f upgrades` | $250k – $8M per level, see [Ranks & Upgrades](Factions-Ranks-and-Upgrades.md) |
 | TNT bank | Free to use |
 
 You start with $5,000, so founding a faction means saving up first — joining someone else's is free.
