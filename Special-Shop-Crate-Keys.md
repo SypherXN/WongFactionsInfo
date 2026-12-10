@@ -18,6 +18,6 @@ The spawner loot overlaps with the [spawners sold here](Special-Shop-Spawners.md
 
 | Item | Price | What it does |
 |---|---|---|
-| Envoy Flare | $500,000 | Calls an envoy event for the whole server: **7–20 crates** spawn around the warzone centre |
+| Envoy Flare | $500,000 | Starts a server-wide Envoy event at **31 fixed crate spots** across the warzone |
 
-It works **only inside the warzone**, and it announces to everyone. Crates are contested, so don't fire one unless you can hold the centre. See [Worlds](Worlds.md) for where the warzone is.
+It works **only inside the warzone**, and it announces to everyone. Other players can claim the crates too. See [Worlds](Worlds.md) for where the warzone is.

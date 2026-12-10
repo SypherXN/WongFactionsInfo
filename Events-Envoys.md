@@ -1,6 +1,6 @@
 # Envoys
 
-**CrazyEnvoys** drops supply crates at fixed spots around the Overworld warzone. Watch for the falling beacon markers and interact with a crate to claim its prize.
+**CrazyEnvoys** drops supply crates at fixed spots around the Overworld warzone. Look for falling beacon markers near players when the event starts. Interact with a crate to claim its prize.
 
 - Scheduled events use a **1-hour countdown** and require **3 players online**.
 - Each drop lasts up to **10 minutes**, so get to the crates before they disappear or someone else claims them.
