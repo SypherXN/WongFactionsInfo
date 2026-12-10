@@ -15,7 +15,7 @@ Mobs stack too, so a busy spawner produces a few large stacks of mobs instead of
 
 ## Buying spawners
 
-Run `/specialshop` and select **Spawners**. This is a **DeluxeMenus** menu, separate from the regular `/shop`. The table lists the prices shown in the menu. Some listings may require a higher balance than the displayed price.
+Run `/specialshop` and select **Spawners**. This is a **DeluxeMenus** menu, separate from the regular `/shop`. The table lists the prices shown in the menu.
 
 | Spawner | Listed price | Recommended kill method |
 |---|---:|---|
