@@ -30,7 +30,7 @@ It adds **19 skills**. Each has its own level, its own unlocks, and a page here 
 
 ## The level curve
 
-Every skill runs from **1 to 1000** (Retro mode), and they all share one curve. The XP needed to go up a level is:
+The server uses Retro mode. Level **1,000** is a common unlock and comparison point, not a server-wide skill cap. For skills that level directly from XP, the XP needed to go up a level is:
 
 `XP = 1020 + 20 × level`
 
@@ -74,6 +74,6 @@ Parties hold **10** players, party members cannot hurt each other, and XP is sha
 
 ## Credits
 
-Credits from [Notes, Bottles & Credits](Making-Money-Withdraw.md) can be spent here: one credit is one skill level. `/mcmmocredits` shows your balance and `/mcmmoredeem` opens the spend menu.
+Credits from [Notes, Bottles & Credits](Making-Money-Withdraw.md) can be spent on the skills in the redeem menu: one credit is one level in the selected skill. `/mcmmocredits` shows your balance and `/mcmmoredeem` opens the menu. Salvage, Smelting and Spears aren't listed.
 
 Levels themselves give no items or money - the unlock is the bonus or ability. There are no level-up rewards on this server.

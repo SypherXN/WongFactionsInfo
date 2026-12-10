@@ -4,11 +4,7 @@ Salvage breaks a tool or piece of armour back into the materials it was made fro
 
 ## How you level it
 
-Salvage has no entry in the server's XP table, so salvaging does not raise the skill. The way up is credits: one credit is one level, spent with `/mcmmoredeem` (see [mcMMO](mcMMO.md#credits)).
-
-## Levels and XP
-
-Levels run **1 to 1000** in Retro mode, and the XP curve is the same for every skill - it is on the [mcMMO page](mcMMO.md#the-level-curve).
+Salvage is the average of your [Repair](mcMMO-Repair.md) and [Fishing](mcMMO-Fishing.md) levels, rounded down. Salvaging doesn't earn Salvage XP, and you can't redeem credits for Salvage directly. Raise Repair or Fishing instead.
 
 ## Breakpoints
 
