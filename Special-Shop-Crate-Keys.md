@@ -4,11 +4,11 @@ Keys open the server's crates. Each tier is a different crate with better loot a
 
 | Key | Price | Best cash prize | Spawners it can give | Gear set chance |
 |---|---|---|---|---|
-| Common | $200,000 | $100,000 | Chicken, Cow, Sheep, Witch | — |
+| Common | $200,000 | $100,000 | Chicken, Cow, Sheep, Witch, Creeper, Pig | — |
 | Unique | $500,000 | $250,000 | Skeleton, Spider, Zombie | — |
 | Elite | $1,000,000 | $500,000 | Enderman | — |
-| Ultimate | $2,000,000 | $1,000,000 | Guardian | 0.5% per piece |
-| Legendary | $4,000,000 | $2,000,000 | Iron Golem, Blaze | 1% per piece |
+| Ultimate | $2,000,000 | $1,000,000 | Guardian, Breeze | 0.5% per piece |
+| Legendary | $4,000,000 | $2,000,000 | Iron Golem, Blaze, Wither Skeleton | 1% per piece |
 
 A key is used up when you open its crate. The **best cash prize** column is the largest money drop in that crate, not the average — most opens pay much less, so a $4,000,000 Legendary key usually does not pay for itself. Buy keys for the spawners and gear, not as an income plan.
 
