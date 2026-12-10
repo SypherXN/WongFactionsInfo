@@ -122,7 +122,6 @@ The **home** is your base - one per faction, and it has to be inside your own cl
 | Command | What it does |
 |---|---|
 | `/f chest` | Open your faction's virtual chest. It can't be raided. Starts at 1 row; the Faction Chest upgrade adds more. |
-| `/f viewchest <faction>` | Look inside another faction's chest. |
 | `/f money` / `/f bank` | Faction bank: `b`, `d <amount>`, `w <amount>`, `ff`, `fp`, `pf`. See [Money & Bank](Factions-Money.md). |
 | `/f tnt` / `/f tnt add <amount>` / `/f tnt take <amount>` | Check, deposit into or withdraw from your faction's TNT bank. |
 | `/f tntfill <radius> <amount>` | Load every dispenser in range from the TNT bank. See [TNT Bank](Factions-TNT-Bank.md). |
